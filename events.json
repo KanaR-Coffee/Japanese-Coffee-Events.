@@ -1,6 +1,18 @@
 [
     {
         "id": 1,
+        "title": "アジア最大のスペシャルティコーヒーイベントにUCC？しかも5ブースも！？その内容とは",
+        "region": "全国",
+        "type": "フェスティバル",
+        "date": "Tue, 08 Dec 2026",
+        "location": "全国各地",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE41azl4eDY4U1k5T0lEVGdXbDQwMlRy...",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41azl4eDY4U1k5T0lEVGdXbDQwMlRyaHlLWXU5a3ZxcGFyUFR0NmgzM3YycWw5SzVMSWhfOFh0Q0lnRXNablBzSVhoaTY1Sm1rekdUZWdqTElsWVdRdVZqbzRKOWlsN213WVZnTg?oc=5",
+        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 2,
         "title": "長崎コーヒーフェスティバルが今年も開催！諏訪神社の境内で国内外の名店を飲み比べ（Kae） - エキスパート",
         "region": "長崎",
         "type": "フェスティバル",
@@ -9,18 +21,6 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxORDEyRi1qRjROemJwQmpDRk8teXFB...",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORDEyRi1qRjROemJwQmpDRk8teXFBbDdabnVRSk8tVjVWR3c3T1VkSEhJOF83S0pFQkRBcURjSDNWamxpMXNtdGNodGYwbjZSTV9XcmVUVG91WTdndWd2UV9wcXJqRkVGZEJEY29SMDhTQ0xEN0NMZ21XWXlVTXI3UzYtQ2dkbVNS?oc=5",
-        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 2,
-        "title": "UCCコーヒーアカデミー神戸校、12月24日にクリスマスイベントを開催！コーヒーのふるまいやラテアート体験、ブレンド作り、コーヒーペアリング、豆・雑貨のお得なセールなど無料コンテンツ含む7企画を実施！",
-        "region": "兵庫",
-        "type": "フェスティバル",
-        "date": "Mon, 07 Dec 2026",
-        "location": "兵庫 特設会場 / 周辺エリア",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WSlFqQzFoNHJRenpaaXdYMHdCbkc0...",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WSlFqQzFoNHJRenpaaXdYMHdCbkc0UVpyU3RucWh6emRFQkhBYTBid2dYRFNQdmp3VjRoZlBnR05hMFJhVzNsWS13aGlncHNo?oc=5",
         "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
     },
     {
@@ -37,14 +37,14 @@
     },
     {
         "id": 4,
-        "title": "コーヒーの祭典「SCAJ2026」でUCCの...｜Release No.3122203｜eltha（エルザ）",
-        "region": "全国",
+        "title": "コーヒーがらや着物の端切れをアートに ホテルと大阪芸大が廃材活用イベント １４日から",
+        "region": "大阪",
         "type": "フェスティバル",
-        "date": "Mon, 07 Dec 2026",
-        "location": "全国各地",
+        "date": "Tue, 08 Dec 2026",
+        "location": "大阪 特設会場 / 周辺エリア",
         "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVY0dGUlFKSUpCc2FseVNXQkt2SnR5...",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVY0dGUlFKSUpCc2FseVNXQkt2SnR5NTM4MmVpTE1jdmxDS1VFRzg0Z0dJVXdtOFJCYUtnelJGS1Bab0lOS0oyY1JYellyRHFMazhDREFKYjltUjJabnc?oc=5",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE85NldxNTZEaGtNSG52bjNhZVM0NlFD...",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85NldxNTZEaGtNSG52bjNhZVM0NlFDWktsWlM2YWQ0SlpuRzZ0WG56bENDMTR4QTQzbDRUWVFVcGFrUnlSSUp3angxdnNaQzVrRkUxdXR1MWU?oc=5",
         "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
     },
     {
@@ -61,18 +61,6 @@
     },
     {
         "id": 6,
-        "title": "ロースター・ショコラトリーなど国内外の69店舗と出合える！『KYOTOコーヒー・チョコレートフェスティバル 2026』開催／京都市勧業館 みやこめっせ",
-        "region": "京都",
-        "type": "フェスティバル",
-        "date": "Thu, 19 Nov 2026",
-        "location": "京都 特設会場 / 周辺エリア",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE03MGZBeVZZeTd1bnpaTFdNWF9qUEhj...",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03MGZBeVZZeTd1bnpaTFdNWF9qUEhjV1VXWGZiZnRkSmFCUUJTN0dReThBTWxLaGRRSXJWTjRNX1NJTGlkOXUtSTdvRzh6aVVUUmpYQnlwODVnMzNXVzhLR01KREkxWkIwQUlUVXp3?oc=5",
-        "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 7,
         "title": "「アライドコーヒーロースターズ」さんで、今年最後の「ガレージセール 工場直売会」の開催",
         "region": "全国",
         "type": "フェスティバル",
@@ -81,18 +69,30 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE03c2ZBUVZhOElHZ1lkYVJTemVGNUxW...",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03c2ZBUVZhOElHZ1lkYVJTemVGNUxWbjMya3FoZkFsMzRjU1poM09sWU54TkVPLXVxY1lxU0g3ZWpIbVBwcXRMU0dkeWRzQnRYQVZmTzQtcUE?oc=5",
+        "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 7,
+        "title": "江東・越中島で「コーヒーフェス」 13店集結、飲み比べや水上クルーズも",
+        "region": "全国",
+        "type": "フェスティバル",
+        "date": "Wed, 25 Nov 2026",
+        "location": "全国各地",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRZ2xobGdsZTBpemZDVzZJeWhaT2JD...",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRZ2xobGdsZTBpemZDVzZJeWhaT2JDbXVWMGM3VkwtcW01N1M5cEdKT2Jobm5uRmRIV1plbmFDenpSM2JuaEhmNHFJcHBielU?oc=5",
         "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
     },
     {
         "id": 8,
-        "title": "浜松市浜名区に12月12日“コーヒー移動販売店”集結！ 「赤電で来場を」店主ら初企画（静岡新聞DIGITAL）",
-        "region": "静岡",
+        "title": "コーヒーの祭典「SCAJ2026」でUCCの...｜Release No.3122203｜eltha（エルザ）",
+        "region": "全国",
         "type": "フェスティバル",
-        "date": "Sun, 06 Dec 2026",
-        "location": "静岡 特設会場 / 周辺エリア",
+        "date": "Mon, 07 Dec 2026",
+        "location": "全国各地",
         "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFByREo0QVBDWmlGS2tha1UyaFBzTlA4...",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByREo0QVBDWmlGS2tha1UyaFBzTlA4YlpOQ2hHWmEwSUJCRS0xRVlTN3VBTVV3dXpEMFBfUFhlT2RXUzVTbFhtVnlNSWJjZzhOSFV6WE82ZFdxdU9wVGlSczZaR0ZmeVJUa1FQcG1rczlnVDltRjJGSWF5TnV5Rjg?oc=5",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVY0dGUlFKSUpCc2FseVNXQkt2SnR5...",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVY0dGUlFKSUpCc2FseVNXQkt2SnR5NTM4MmVpTE1jdmxDS1VFRzg0Z0dJVXdtOFJCYUtnelJGS1Bab0lOS0oyY1JYellyRHFMazhDREFKYjltUjJabnc?oc=5",
         "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
     },
     {
@@ -109,6 +109,42 @@
     },
     {
         "id": 10,
+        "title": "世界遺産・勝連城跡に、使い捨てカップのないコーヒーイベントを！",
+        "region": "全国",
+        "type": "フェスティバル",
+        "date": "Wed, 09 Sep 2026",
+        "location": "全国各地",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VM29mTmNISDRWSENxSkRWM0ZYSWZp...",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VM29mTmNISDRWSENxSkRWM0ZYSWZpOGVaQjBXd1pER3h0Y2hSLXBOVXF2S0FJWElIZGluN0llSzAya3ZPWUFQUUs0T1VqNkNobEUw?oc=5",
+        "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 11,
+        "title": "ロースター・ショコラトリーなど国内外の69店舗と出合える！『KYOTOコーヒー・チョコレートフェスティバル 2026』開催／京都市勧業館 みやこめっせ",
+        "region": "京都",
+        "type": "フェスティバル",
+        "date": "Thu, 19 Nov 2026",
+        "location": "京都 特設会場 / 周辺エリア",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE03MGZBeVZZeTd1bnpaTFdNWF9qUEhj...",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03MGZBeVZZeTd1bnpaTFdNWF9qUEhjV1VXWGZiZnRkSmFCUUJTN0dReThBTWxLaGRRSXJWTjRNX1NJTGlkOXUtSTdvRzh6aVVUUmpYQnlwODVnMzNXVzhLR01KREkxWkIwQUlUVXp3?oc=5",
+        "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 12,
+        "title": "「UCCカプセル珈琲店」来場者数1万人超えを達成 3年目の挑戦で見えてきた販促のチャンス | 販促会議",
+        "region": "全国",
+        "type": "フェスティバル",
+        "date": "Sun, 06 Dec 2026",
+        "location": "全国各地",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5UeHplMURfbmR3U3F3dnFRNk5CODUt...",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UeHplMURfbmR3U3F3dnFRNk5CODUtbHNUVHNKNzJqTmw5ZTB0X0Z5aGgwaUs2NER5Nmd4VlpMR2lxUHNTTEZfMEI0amRSTkJvVFdBdmI0M2RUM1I5Y0VrOHdqU0ZvVkR6Smc1WUhPYXExSjhVU2s3dQ?oc=5",
+        "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 13,
         "title": "全国11の町のコーヒーを浅草で ENGAWA ASAKUSAでイベント開催",
         "region": "全国",
         "type": "フェスティバル",
@@ -117,10 +153,22 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zOE40RTRZN3R1a0tzek4tNlhVZGRi...",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zOE40RTRZN3R1a0tzek4tNlhVZGRiM01SdDlSeUVKVkRCRzFRNWFMcWNadmJvdV9yd3pyQWRUT2JtbWk4THFPZHNn?oc=5",
+        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 14,
+        "title": "【25周年】ノリタケの森でコーヒーイベント 40店舗以上の自家焙煎店が集結（テレビ愛知）",
+        "region": "愛知",
+        "type": "フェスティバル",
+        "date": "Sat, 21 Nov 2026",
+        "location": "愛知 特設会場 / 周辺エリア",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE12UWViN0FZMUM1RGhSSHplSlptZ3RL...",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12UWViN0FZMUM1RGhSSHplSlptZ3RLQXV5ZjVvbzRIemVDTzhscDJZN1FpSTFQSW0zVkRPbXppLTNsZ2FqSFhYTFBsYThIdHIydGh4ZmdSc3ZMREo0WXFYTUJ4Z3VsbnVfdTVnbzZGR1Zpc0hKRUN1cGc5QXpaN2s?oc=5",
         "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 11,
+        "id": 15,
         "title": "コーヒーを“知る・味わう・楽しむ”1年を締めくくる年末イベント「UCC COFFEE ACADEMY 感謝祭2026 in TOKYO」12月4日・5日開催～希少なCOEコーヒーからペアリング体験まで、コーヒーの奥深い魅力を味わう2日間",
         "region": "全国",
         "type": "フェスティバル",
@@ -132,43 +180,7 @@
         "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 12,
-        "title": "【25周年】ノリタケの森でコーヒーイベント 40店舗以上の自家焙煎店が集結",
-        "region": "愛知",
-        "type": "フェスティバル",
-        "date": "Sat, 21 Nov 2026",
-        "location": "愛知 特設会場 / 周辺エリア",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZnY2WnRid0VuNGVjNjVvT29JWDRv...",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZnY2WnRid0VuNGVjNjVvT29JWDRvQzgyQ3pVWTZfdXl1aXlDUXFlZ19ScnlqRHFuWUl4LVRhSTNnM2l1N0ZfVzVwMHhwSExSbzN0NV9fam1naUE?oc=5",
-        "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 13,
-        "title": "世界遺産・勝連城跡に、使い捨てカップのないコーヒーイベントを！",
-        "region": "全国",
-        "type": "フェスティバル",
-        "date": "Wed, 09 Sep 2026",
-        "location": "全国各地",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VM29mTmNISDRWSENxSkRWM0ZYSWZp...",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VM29mTmNISDRWSENxSkRWM0ZYSWZpOGVaQjBXd1pER3h0Y2hSLXBOVXF2S0FJWElIZGluN0llSzAya3ZPWUFQUUs0T1VqNkNobEUw?oc=5",
-        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 14,
-        "title": "滋賀コーヒーフェス「Shiga COFFEE FES.秋」11月28日・29日に草津川跡地公園で開催（Kae） - エキスパート",
-        "region": "滋賀",
-        "type": "フェスティバル",
-        "date": "Sat, 28 Nov 2026",
-        "location": "滋賀 特設会場 / 周辺エリア",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTBjcFlrQm1CVUZJMEM1RENFcm9k...",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTBjcFlrQm1CVUZJMEM1RENFcm9kVW5sWko1WlF5OVJHdkFtc2dDa19YYjU1bGpMWHhnUmROMGJpLTYyRHNtOF9GLWYzQmwzbU5QUy16cktEd0h2VlJiVjZ0dms5S19YajJQQ0FKTlNjUDRnaWNydHBNOGFDSDlNY29XUWZ2VTBE?oc=5",
-        "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 15,
+        "id": 16,
         "title": "全国の人気コーヒーショップがサンポート高松に集結！「KAGAWA COFFEE MARKET」開催（Kae） - エキスパート",
         "region": "全国",
         "type": "フェスティバル",
@@ -177,10 +189,22 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazl3WFpqLUUySDRDVDRxbHZ6cEtF...",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazl3WFpqLUUySDRDVDRxbHZ6cEtFMElJUzZUQVRPRVZ3bzl6UURFeWFSbE1aX1hGN3VYcm96MU8xS0tndWRjVXowX3FoUFRrUFRNUEtBQ0dEbHNLTWpqc3hDbVJmZ1R5VWptS3JyMWdVdmlaU2NtRUxMdWc4OFlETy1JZnZqQUdk?oc=5",
-        "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
+        "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 16,
+        "id": 17,
+        "title": "滋賀コーヒーフェス「Shiga COFFEE FES.秋」11月28日・29日に草津川跡地公園で開催（Kae） - エキスパート",
+        "region": "滋賀",
+        "type": "フェスティバル",
+        "date": "Sat, 28 Nov 2026",
+        "location": "滋賀 特設会場 / 周辺エリア",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTBjcFlrQm1CVUZJMEM1RENFcm9k...",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTBjcFlrQm1CVUZJMEM1RENFcm9kVW5sWko1WlF5OVJHdkFtc2dDa19YYjU1bGpMWHhnUmROMGJpLTYyRHNtOF9GLWYzQmwzbU5QUy16cktEd0h2VlJiVjZ0dms5S19YajJQQ0FKTlNjUDRnaWNydHBNOGFDSDlNY29XUWZ2VTBE?oc=5",
+        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 18,
         "title": "本町公園で「和歌山珈琲市場」 初の3日間開催、県内外の200店が参加（みんなの経済新聞ネットワーク）",
         "region": "和歌山",
         "type": "フェスティバル",
@@ -189,22 +213,10 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBySmNKY2FCYkRPNVBHNEFsZmtJc29m...",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBySmNKY2FCYkRPNVBHNEFsZmtJc29mTnpVMWl0eW94QThpLTI3NUdNeTVZUllqYnVhVEwtMGxLT3JZTElVd21tVE9WZURtLXo1OFpKRzNyTFlnTmo3R2VGUGNEbVYzQzJ6TTNnN3RuYkdVck4waEh0aVNyMUR6Rmc?oc=5",
-        "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
+        "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 17,
-        "title": "浜松・美薗中央公園で「てんないコーヒーフェス」 実店舗のない20店集結（みんなの経済新聞ネットワーク）",
-        "region": "全国",
-        "type": "フェスティバル",
-        "date": "Wed, 25 Nov 2026",
-        "location": "全国各地",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBkMnQ1cllTYm51YllxWktiYzhUTDlr...",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkMnQ1cllTYm51YllxWktiYzhUTDlrdks0S3k2N0dWMnRYZmdzbjdqcEx6TTdCbDRZSjVDcUE5WkJuOU5jT3h0VmptbnRQd3d1MEhBOGU0SWRUM3gwTXNVVHFkYlhucE5QUlRzOHpHbU1qSnJfTjMtamJGWlpzbFU?oc=5",
-        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 18,
+        "id": 19,
         "title": "千葉・ボタニカミュージアムでコーヒーフェス 花とのコラボ企画も（みんなの経済新聞ネットワーク）",
         "region": "千葉",
         "type": "フェスティバル",
@@ -213,10 +225,10 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE82Y0ZLTTFOdUh4SkdhU0w1aVZiNnVt...",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82Y0ZLTTFOdUh4SkdhU0w1aVZiNnVtYlN1SnAta0llaEJjM3ZrbjlNODlucktmSm0zcmRoUW5SeTNjQlJBY1JfRGtVY0JUckhFekE3cUNUUVRLTkFSTWxUSUFtWnpoalVXYUMwSzJGMW1MT3h6cjZOWThPaW9XMlE?oc=5",
-        "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
+        "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 19,
+        "id": 20,
         "title": "京都・岡崎でコーヒーとチョコの祭典 69店出店、日本初カカオ焙煎大会も（みんなの経済新聞ネットワーク）",
         "region": "京都",
         "type": "ポップアップ",
@@ -225,10 +237,10 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBGWnNTcko1Mm1aVlNyWkE3VXNPZW9v...",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGWnNTcko1Mm1aVlNyWkE3VXNPZW9vZnlIenJZRnp6TW5PTWVteXcxdVBjekh0akdROXZqWXVuZFhHZkNhSzBHcW9RSC1PdUFRUk1SeE9Tb0c1MTRkUmMybFFBUzFvNmx6YTlrbnBnVFVrcUluS2FFZDVhdTlvVTQ?oc=5",
-        "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
+        "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 20,
+        "id": 21,
         "title": "すみだで、コーヒーを。「Sumida Coffee Festival」11/8（土）＆9（日）錦糸公園で開催！",
         "region": "全国",
         "type": "フェスティバル",
@@ -237,10 +249,10 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Dd3RWek9WZG1VS1RJMjNaX2lubkZa...",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Dd3RWek9WZG1VS1RJMjNaX2lubkZaRnRvcW5uUjR6NVY0UzVya05aenVqQUQ1bkxtVnBUd1o2Zk9wc2lFcEJWZnNHa2FuVVdya1NXTUNHajg?oc=5",
-        "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
+        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 21,
+        "id": 22,
         "title": "錦糸公園で「すみだコーヒーフェス」 コーヒーやパンなど41店集結",
         "region": "全国",
         "type": "フェスティバル",
@@ -249,18 +261,6 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE54R1RpYTJTZ3RiTmVvTi1MZnNvbHFz...",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54R1RpYTJTZ3RiTmVvTi1MZnNvbHFzTnJRazkzWWc3dlpGbjlSbmVOX3o3RTlRX3otU1A0S2RqSEMtSU1NYXVfWXlfZ2plNjlYVGc?oc=5",
-        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 22,
-        "title": "長野コーヒーフェスティバル2026 in 野辺山：11/14(土)・15(日)",
-        "region": "長野",
-        "type": "フェスティバル",
-        "date": "Fri, 30 Oct 2026",
-        "location": "長野 特設会場 / 周辺エリア",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBsTm4zMlBISUNDdnBlZWlPdjAwNEc0...",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsTm4zMlBISUNDdnBlZWlPdjAwNEc0MV9ZRnJ4S1dKS1NGOGh2MHE5WjBTZ0FBQlZkNWtNVzhheXgyVzhINWhTcTVDZ3pqa1k5Tnk1RmtaZ3pjTGE3QkY3aTJabEJJdlA4WGZjSldxbllibFJQbkE?oc=5",
         "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
     },
     {
@@ -277,26 +277,26 @@
     },
     {
         "id": 24,
-        "title": "12/4(金)発売 全自動コーヒーマシン 「JURA E8」体験イベント | 蔦屋家電＋ 二子玉川家電",
+        "title": "サンポート高松で「カガワコーヒーマーケット」 50周年タウン誌が企画（みんなの経済新聞ネットワーク）",
         "region": "全国",
-        "type": "フェスティバル",
-        "date": "Sat, 28 Nov 2026",
+        "type": "マーケット",
+        "date": "Wed, 11 Nov 2026",
         "location": "全国各地",
         "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTlMZU50Vk84WnBNeDkzSEhxNGNY...",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTlMZU50Vk84WnBNeDkzSEhxNGNYa3dZdUNBUXUwQUM1SzFGaFc1TnZySlR1NUJyVU1ueXU0eG5YdHBhS1ZjOE51UWtia0d5NTBma1R2dHpucU9LSHdVY0VxOTBUODFLb2g4eU01UVJuMU56OGYzRjNYVk5KV1FldVQ2ZlhqQ3BZQXhjSlduUVkyYWs?oc=5",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE83Y2hXOGZ1Vm02WXlHTmZ6VzJ2VU82...",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Y2hXOGZ1Vm02WXlHTmZ6VzJ2VU82dlFPdV9ENFdGVEdhc3RNNGRNaGxPRUZ6RDN1VDhxOHNVZWJWQy1NazNkSy1FaEpmbEd3LTAxa1pwNFBvZGx1SWVvRTFZOVBtV3huM0d0azJYWmFkaE1CdERIOEYzdEN4SDA?oc=5",
         "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
     },
     {
         "id": 25,
-        "title": "【フェア】Kathmans Gold（カトマンズゴールド） 一杯のコーヒーに、ネパールの物語を | 代官山T-SITE",
-        "region": "全国",
+        "title": "長野コーヒーフェスティバル2026 in 野辺山：11/14(土)・15(日)",
+        "region": "長野",
         "type": "フェスティバル",
-        "date": "Fri, 13 Nov 2026",
-        "location": "全国各地",
+        "date": "Fri, 30 Oct 2026",
+        "location": "長野 特設会場 / 周辺エリア",
         "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBQbUpwQzcydEY3WUpIaHgtc3N4bUxj...",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQbUpwQzcydEY3WUpIaHgtc3N4bUxjNVl0b0lEMnRaNHVhMlpjNElWR1IwQ1pUaWhSaTJyUm5HMURxVjBLZWJYbEpaRHNUeGZXc3YwcjJCYU9XSGQyM25VSzBDWEV3dHR1dTFYcDA3UEtpSzZXRTc5ZQ?oc=5",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBsTm4zMlBISUNDdnBlZWlPdjAwNEc0...",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsTm4zMlBISUNDdnBlZWlPdjAwNEc0MV9ZRnJ4S1dKS1NGOGh2MHE5WjBTZ0FBQlZkNWtNVzhheXgyVzhINWhTcTVDZ3pqa1k5Tnk1RmtaZ3pjTGE3QkY3aTJabEJJdlA4WGZjSldxbllibFJQbkE?oc=5",
         "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
     },
     {
@@ -337,6 +337,18 @@
     },
     {
         "id": 29,
+        "title": "浜松・美薗中央公園で「てんないコーヒーフェス」 実店舗のない20店集結",
+        "region": "全国",
+        "type": "フェスティバル",
+        "date": "Wed, 25 Nov 2026",
+        "location": "全国各地",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUOWtMaWhEVGRKMXlRc2FsNlVWXzgy...",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUOWtMaWhEVGRKMXlRc2FsNlVWXzgyUE9kdU5TcGZsX3ZoQk4xWVJqQXo3MTVleWkxQk1iNkFLc0liMnlDV0tURHJaZnJmRFpBWHRCczZR?oc=5",
+        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 30,
         "title": "ジャパンコーヒーフェスティバル2026 in宝塚",
         "region": "全国",
         "type": "フェスティバル",
@@ -345,10 +357,22 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsY1k1RnBxaXpMWGc2bmZiM01MV01Y...",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsY1k1RnBxaXpMWGc2bmZiM01MV01YSkFUMkRWYmpTd0V2NjVjNFh1Y1djcGE5al9xUE80Z1JUZzZNbE96UHlCTXBjcGJheEhrcXY0REFDZjRnb3duSkE?oc=5",
-        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+        "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 30,
+        "id": 31,
+        "title": "【11/28・29開催】静岡西部で楽しむ週末イベント！個性派約30店コーヒーフェス、バイクのふるさと浜松、龍潭寺の夜間特別公開",
+        "region": "静岡",
+        "type": "フェスティバル",
+        "date": "Fri, 20 Nov 2026",
+        "location": "静岡 特設会場 / 周辺エリア",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYV1E0OWNFWFBhNnBBVFdiRV9VVkg0...",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYV1E0OWNFWFBhNnBBVFdiRV9VVkg0anRPZmxERnowQ2pDWjdSR0lMbnRDWG1JMnlqSFVmWGdWYXo5MlNraThXRHRlLTNCS0xNWkFqVHp1Rk5TMm0zUlBj?oc=5",
+        "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 32,
         "title": "【金沢イベント】パンとコーヒーの祭典♡10/12（月・祝）「金沢コーヒーヴィレッジVol.5」がしいのき迎賓館 石の広場にて開催！",
         "region": "石川",
         "type": "フェスティバル",
@@ -357,10 +381,10 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDY29FZG5hOHI2NWhuTGNNR3dmRVdZ...",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDY29FZG5hOHI2NWhuTGNNR3dmRVdZQU02ZnVNeXNwTEpRZ1FXSGFSWlpqMVNZZFp2ZEtZWXFIQm1oQjBfX2FZX3l3S0YtRDFHU3lFZ3AySEhjUEZkOTZkTFdfWXplQ0s2?oc=5",
-        "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
+        "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 31,
+        "id": 33,
         "title": "「大学をもっと楽しい場所に」学生コーヒーサークル『Moguccio』が学内試飲会開催とジャパンコーヒーフェスティバルに初出店!",
         "region": "滋賀",
         "type": "ポップアップ",
@@ -369,22 +393,10 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE80MGVnOWxpQ0lyRHFlYjZWdzZuTWNw...",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80MGVnOWxpQ0lyRHFlYjZWdzZuTWNwQUg4cl9ILUwwQktpX3JqSjJvR3VhOVB4b0VBX1I0OW9Nb0N2NVhvY3FPbzBBa2VqdTFWTmNVWmM3M1N4eVdxMXJiOQ?oc=5",
-        "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
+        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
     },
     {
-        "id": 32,
-        "title": "香りで、会話で、町を知る。全国11の町のコーヒーを浅草で楽しむイベントがENGAWA ASAKUSAでスタート！",
-        "region": "全国",
-        "type": "フェスティバル",
-        "date": "Sat, 05 Dec 2026",
-        "location": "全国各地",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE03THZtdG41cy05aXVqS3IzaXZWaEdO...",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03THZtdG41cy05aXVqS3IzaXZWaEdOWDRTai1fSG1xVnVLSGtESmdtTFFxNDllNkI0d0s1alJlYTJrRWFlTTZ3WDFqM0xWVE5ubUgtZ2gwa3VXQmh3Y1NSOFhZVzREMmNPS0NkZ2I5QVY3RVNfTUF3ZDBJZw?oc=5",
-        "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 33,
+        "id": 34,
         "title": "アジア最大級のスペシャルティコーヒーイベント「SCAJ2026」に10万人超 4日間で過去最多の来場者",
         "region": "全国",
         "type": "フェスティバル",
@@ -393,42 +405,30 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNb0pFbkpaQVI3ejFoZ2ZBRVRxNDU4...",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0pFbkpaQVI3ejFoZ2ZBRVRxNDU4NjVxYldnbGpJUXNXMWtodF9rNWlpZG84dlFFQkhpd0UtOXVTekpyZEFDdU80Vkhva3NuTzE1bXVHcjR3bWFlZ01PRS1CWjhkd3doMGN3TUpwTUN1Zl9wMVNxdUhENXY1QnVXZ21oaENPNVQ4WVoyb0lUTTNDLWZ2QjlLdU9YVTBwdw?oc=5",
-        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 34,
-        "title": "物語に合わせてコーヒーをチョイス「クリスマス輪読会」 高松市とスタバの連携イベント12月4日に開催",
-        "region": "全国",
-        "type": "フェスティバル",
-        "date": "Wed, 25 Nov 2026",
-        "location": "全国各地",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1acW1YMk9qT0d4RGVvcE9tc1FFZEMt...",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1acW1YMk9qT0d4RGVvcE9tc1FFZEMtM2JiLTlWM3ZTTHJ1emlUdXlnQ0RqaDdaUUxhR25PVVB5N1lRQmo2a3FVTzNuVVhxRFZK?oc=5",
         "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
     },
     {
         "id": 35,
-        "title": "【イベント＆オンライン配信(Zoom)】THAI Coffee Session -タイと日本をコーヒーでつなぐ– | 代官山T-SITE",
+        "title": "【2026/10/18】2組のバリスタによるコーヒーイベント「もりまちマルシェ Vol.1 コーヒーとごはん」（森町）",
         "region": "全国",
-        "type": "フェスティバル",
-        "date": "Thu, 08 Oct 2026",
+        "type": "マーケット",
+        "date": "Fri, 16 Oct 2026",
         "location": "全国各地",
         "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0waTdnakl4QkVabFhGaWQ3SHY3MXVO...",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0waTdnakl4QkVabFhGaWQ3SHY3MXVOLWpXZTB3SzNHUEZKd3l5UkVndmNER0xidndkT2g4N1ptaGN5RVBtUFVXNTRsREM4WXdwS09ZUml4ME9iNl9VcmpLWnYweDQ5eXMtTGJDVW84amZGYVlp?oc=5",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpaXJsSjhTcHZXUk1NQk5rdWl6ZTBZ...",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpaXJsSjhTcHZXUk1NQk5rdWl6ZTBZbXR4LVBIV3czNlFjZ3dkUk9mT25ZNURIdFBxeVRpdk5vUkY0R2xhX211TklESHBoMy1jaXAwVDBTa3Rpbl9LdGc?oc=5",
         "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
     },
     {
         "id": 36,
-        "title": "サンポート高松で「カガワコーヒーマーケット」 50周年タウン誌が企画",
+        "title": "【イベントは終了しました】第2回コーヒースタンプラリー",
         "region": "全国",
-        "type": "マーケット",
-        "date": "Tue, 10 Nov 2026",
+        "type": "フェスティバル",
+        "date": "Fri, 07 Aug 2026",
         "location": "全国各地",
         "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zdWE5TUFwaC02N0FJdG1hSE5lSVhJ...",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zdWE5TUFwaC02N0FJdG1hSE5lSVhJbXo0VklNYkh5Tm56RGhhYmZDelpzc3E2Smg2OWdUcVQ0QV9xY3p5V3NfUVBvdnI0VERoMUVJNmVR?oc=5",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9pa05rUW1aZVFhZExrbHp2V3V6a2hH...",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pa05rUW1aZVFhZExrbHp2V3V6a2hHS3oxNnVSZG00S2NaNVlDUHZrMTZ5U1F1eFdhTUZaMVI3VUtXNGpKcWYxd0F1X20tYzlzMGNtT1Jxa2gtSlN4bTBpbDdUY2I2aG9ycmc?oc=5",
         "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
     },
     {
@@ -445,30 +445,18 @@
     },
     {
         "id": 38,
-        "title": "【11/28・29開催】静岡西部で楽しむ週末イベント！個性派約30店コーヒーフェス、バイクのふるさと浜松、龍潭寺の夜間特別公開",
-        "region": "静岡",
+        "title": "東海エリア最大級のコーヒーイベント「珈琲博覧日」久屋大通で11月3日に開催",
+        "region": "愛知",
         "type": "フェスティバル",
-        "date": "Fri, 20 Nov 2026",
-        "location": "静岡 特設会場 / 周辺エリア",
+        "date": "Tue, 03 Nov 2026",
+        "location": "愛知 特設会場 / 周辺エリア",
         "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYV1E0OWNFWFBhNnBBVFdiRV9VVkg0...",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYV1E0OWNFWFBhNnBBVFdiRV9VVkg0anRPZmxERnowQ2pDWjdSR0lMbnRDWG1JMnlqSFVmWGdWYXo5MlNraThXRHRlLTNCS0xNWkFqVHp1Rk5TMm0zUlBj?oc=5",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsbUhvNGlEaVJZdjR5SzF0WXZlcHVR...",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsbUhvNGlEaVJZdjR5SzF0WXZlcHVRcWNQWlZlT0puQnBFWUJIdkdNN3N2MkpsQTdWbmZMcTVOSjR0R2p3cERlOUViV0o0LXM?oc=5",
         "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
     },
     {
         "id": 39,
-        "title": "【2026/10/18】2組のバリスタによるコーヒーイベント「もりまちマルシェ Vol.1 コーヒーとごはん」（森町）",
-        "region": "全国",
-        "type": "マーケット",
-        "date": "Fri, 16 Oct 2026",
-        "location": "全国各地",
-        "organizer": "自動巡回クローラー",
-        "desc": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpaXJsSjhTcHZXUk1NQk5rdWl6ZTBZ...",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpaXJsSjhTcHZXUk1NQk5rdWl6ZTBZbXR4LVBIV3czNlFjZ3dkUk9mT25ZNURIdFBxeVRpdk5vUkY0R2xhX211TklESHBoMy1jaXAwVDBTa3Rpbl9LdGc?oc=5",
-        "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-        "id": 40,
         "title": "「アーモンド効果」を外食でも スペシャルティコーヒーイベントで江崎グリコが提案強化",
         "region": "全国",
         "type": "フェスティバル",
@@ -477,6 +465,18 @@
         "organizer": "自動巡回クローラー",
         "desc": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1zVUxWbnZaTmQ3Z2pLaEtHWFh4blZO...",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zVUxWbnZaTmQ3Z2pLaEtHWFh4blZOSnpWU3ZwNmk4ckJ2S19GVUVEcXR3eGZESUdFa2VWLWJ2OWpsdVlMRGNad09JakwzOWJMLUVRMzlsaVgtVExjV1ZGOXV1cnhOX1QxR2tMcg?oc=5",
+        "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 40,
+        "title": "【イベント＆オンライン配信(Zoom)】THAI Coffee Session -タイと日本をコーヒーでつなぐ– | 代官山T-SITE",
+        "region": "全国",
+        "type": "フェスティバル",
+        "date": "Thu, 08 Oct 2026",
+        "location": "全国各地",
+        "organizer": "自動巡回クローラー",
+        "desc": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0waTdnakl4QkVabFhGaWQ3SHY3MXVO...",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0waTdnakl4QkVabFhGaWQ3SHY3MXVOLWpXZTB3SzNHUEZKd3l5UkVndmNER0xidndkT2g4N1ptaGN5RVBtUFVXNTRsREM4WXdwS09ZUml4ME9iNl9VcmpLWnYweDQ5eXMtTGJDVW84amZGYVlp?oc=5",
         "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
     }
 ]
