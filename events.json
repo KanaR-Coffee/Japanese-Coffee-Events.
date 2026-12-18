@@ -1,14 +1,1 @@
-[
-    {
-        "id": 1,
-        "title": "最新のコーヒーイベント情報を収集中です",
-        "region": "全国",
-        "type": "フェスティバル",
-        "date": "2026/12/17",
-        "location": "日本全国",
-        "organizer": "BrewSync System",
-        "desc": "自動巡回システムが最新のトピックをスキャンしています。",
-        "url": "https://www.google.com/search?q=コーヒーイベント",
-        "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
-    }
-]
+[]
