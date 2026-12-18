@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "status": "not_run",
+  "attempted_at": null,
+  "last_success_at": null,
+  "last_full_success_at": null,
+  "queries_attempted": 0,
+  "queries_succeeded": 0,
+  "event_count": 0,
+  "verified_count": 0,
+  "candidate_count": 0
+}

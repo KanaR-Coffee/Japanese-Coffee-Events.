@@ -1,32 +1,50 @@
 name: Daily Coffee Events Update
-
 on:
   schedule:
-    # 毎日日本時間の朝4時に自動実行（UTC 19:00）
     - cron: '0 19 * * *'
-  workflow_dispatch: # 手動でいつでも実行できるボタン
-
+  workflow_dispatch:
+concurrency:
+  group: coffee-events-main
+  cancel-in-progress: false
+permissions:
+  contents: write
 jobs:
   update-events:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    timeout-minutes: 25
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
         with:
-          python-version: '3.10'
-
-      - name: Run automated update script
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Collect events
+        id: collect
         run: |
+          set +e
           python update_events.py
-
-      - name: Commit and push changes
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "🤖 [Automated] Daily coffee events sync completed"
-          file_pattern: "events.json"
-          branch: main
+          result=$?
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+          exit 0
+      - name: Commit and push data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add events.json sync-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh coffee event data'
+            git push origin HEAD:main
+          fi
+      - name: Report collection status
+        env:
+          RESULT: ${{ steps.collect.outputs.result }}
+        run: |
+          if [ "$RESULT" = 1 ]; then
+            echo '::warning::Some RSS queries failed. Existing usable events retained.'
+          elif [ "$RESULT" != 0 ]; then
+            echo '::error::Collection failed. See sync metadata and logs.'
+            exit 1
+          fi
