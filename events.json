@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-38085e74903a1997a4591d47",
-    "title": "コーヒー製作体験会！「BYSN TODA ROASTERY」で12月19日（土）に開催。",
-    "region": "地域未確認",
-    "type": "セミナー・体験",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-19",
-    "date_quality": "inferred_year",
-    "published_at": "2026-12-14",
-    "location": null,
-    "organizer": null,
-    "source": "戸田公園ガイド",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50UzNTeERrNlRHRnJVWVVFaFVRbDNjamJjbGZ0VGxXbkRrVXZsekVyRk1KVGVZMVBJSUd3eXFVVGVCeWNzemlkWVhvRkotMnJFRV9mVzlOTXZvTUZzLVZZNVpLbWJ5U0pKOFlr?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-6905e69709a9ba3854f20080",
     "title": "UCCコーヒーアカデミー神戸校、12月24日にクリスマスイベントを開催！コーヒーのふるまいやラテアート体験、ブレンド作り、コーヒーペアリング、豆・雑貨のお得なセールなど無料コンテンツ含む7企画を実施！",
     "region": "兵庫",
@@ -87,6 +72,21 @@
     "organizer": null,
     "source": "信濃毎日新聞デジタル",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mR1NlbFNrRFZsOXY0cDd3MVZFLXhMYWhIRGVlWW5mTnluMC05MlFqbUlSOTBLX0NDbTQ3cUl2OFNwRW00UWlXYjdPZmFZbVhjNkZaLXhyYnRkbG1JNlZ4M0E4ZUw4QkJPYl9LMUtzd2Q?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-472ac39e252b39bd72d503bf",
+    "title": "#地域イベント #お餅つき大会 #コーヒーとイロイロマルシェ #オーシャンアート : ブログ : 枝川 まい",
+    "region": "地域未確認",
+    "type": "マーケット",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-14",
+    "location": null,
+    "organizer": null,
+    "source": "公明党",
+    "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQOE0yb0cyYjg2OEFIVzFoVTVHM1pqNTFGV01iSnRDVF9UM09MSWJKRURNX0NSRWltV1gtS1YzSjN5Um12cFZ0MVFkZzhtYzJBelhfd2YySkxCX3R2MUY1bnhha0ZBaC1SQ3Btd2NhTk5lSkVfOHlFX25VRVQ1cXUyTlNocVZqNjdRdFpZS1F3NFZCN0syY0FvQ1lKT0hQMnJmcTFxQm5NWDRKMU8wdDJka24waC1oRHFyMldtSFhZQVJqSmdSUno0bmNVQUU2eS1BUXYwSlhCSzhvWHZwZ2luU0libmI5SFJlVUdDYW43Zl8xVXJnZEh4dEI3STA0ODJTUVl1T2tZNUVXdGYwcnFDaGFVNGF0blk1ekNKUEhPdGdjcEtpbW9hRHlmOHJWUTQtMEZCWEtkcFJweHdLSnZPMHZnSV9sRW1qd1c4RFo0bXdMUl9HSEVZa0VBNml0SmhhaGxDQW5EU2c?oc=5",
     "status": "candidate"
   },
   {
@@ -300,21 +300,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-265a384720ef1eafe79bdb85",
-    "title": "「すみだコーヒーフェス」開催迫る テルミナが初出店、限定セットも",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-04",
-    "location": null,
-    "organizer": null,
-    "source": "すみだ経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZZEswS1JPM0kzSWFDdEFnelFFT1RWOUxTOUVxODJFbWlpT3pWUTZRMktKdTZyRTN6ZExOMTYwWGR3TG1TdUMweEczbHgwaVdLWGc?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-a7b84fc73fb9766d9354c7bd",
     "title": "「アライドコーヒーロースターズ」さんで、今年最後の「ガレージセール 工場直売会」の開催",
     "region": "地域未確認",
@@ -382,11 +367,11 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-04",
+    "published_at": "2026-12-05",
     "location": null,
     "organizer": null,
-    "source": "47NEWS",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15cjk3ZEZseDdWZmZQZXNFZkhfU1JvZ18xbnliSVl5Zy1lSTJRU0lPZFROck1aV2N6Rk94ZnlSaFpCaURNWktaajFkbw?oc=5",
+    "source": "中日新聞Web",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KRWt6OWVrLXc3QV8teEM0cVdHanJIWmVZcVZvbG1TVlR6aWRwZUZpOWdOZW9qeElTSjdfX0ZDVGdyMFU0b3Q5cUxjZEY5TGlrdF9vUQ?oc=5",
     "status": "candidate"
   },
   {
@@ -701,7 +686,7 @@
     "location": null,
     "organizer": null,
     "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04UFpZdWVLRlBYclFVdGVOdFRQZ3VvVVQ2RGxGTDZNUExNbzVBZEZJVEowOWFrMDBkM0t4VFZaa0NmcmFpb29TS190Q0NxWnIyWTMwWTRGVHd2a0VvOEVLZTUxdDlPRVJnM2c?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NnlPOGhqd2ExZDhKVTZ6dWtjaUUxUkwwR0kxaUJtZXZGUjNVR2s1Mlp3ZUROUkNidGdVcmxhbEsxeUMzaG1BaUFIUUxscE9DVkZ1alFqamtfOUZqWmVYQTdOT1BrNHhsbVlz?oc=5",
     "status": "candidate"
   },
   {
@@ -762,21 +747,6 @@
     "organizer": null,
     "source": "アットエス",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WMWdlLU5xOE55ZlQzUFBOMkpiSExsM3JvYm05emlrLUtFM0F5WnV1LTFzdXVqSjZIUEhWRzdmU29vZ1EwRzRYZ2JDYVdCeTUyQW0xeg?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-f14e91c1efec220cc5cb55f5",
-    "title": "にぎわう錦糸公園（昨年のコーヒーフェスの様子）",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-04",
-    "location": null,
-    "organizer": null,
-    "source": "すみだ経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsMzV2T25xTEY2TXVxQV9VY3F4YzFOVW4xd18zOTBGbUJicm5qRERvNGRJVWkwclpVWF9xSDc5RUwzcDZTMTRRcExhX1Zfd3ZRRnYtbA?oc=5",
     "status": "candidate"
   },
   {
@@ -1162,11 +1132,11 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-18",
+    "published_at": "2026-12-19",
     "location": null,
     "organizer": null,
-    "source": "クレアウェブ",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2aWRzRmQwal9JSHdKSWpacUY1WHAxU19ZbmhlZllhekJmREZtOUxJdW1LUWVFMlVLN3ZBQTg0RFpNZVZGeThfSjROa09tWHBxNVRLWVBXNmphbHVSdC1EUmx3Y3RSalFoQXNiUmxzN3J0Zw?oc=5",
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISzdaemIxS0F4TGtpR3gya3hURXVBV2Q4RUxyRlJ1RkxDM0ZIN0VjVVl5alQ0SWE1djNkMkNpeGpNenVqZmFBUTFjWkZLWGZ4M1pCNw?oc=5",
     "status": "candidate"
   },
   {
@@ -1272,21 +1242,6 @@
     "organizer": null,
     "source": "TRILL",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ud3IzVGZBTGdmOWkwYUxSOWYzR0dFM29XQndnR3RvZXltMDZZbTI5VXdFLXNWc3RNWUd2M3N4TkpydU8yOU9feVp3WmdONWc?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-1c9c80560847528f97e4b7ca",
-    "title": "全国のコーヒー専門店が小山に集結 7、8日にフェス、飲み比べも",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-04",
-    "location": null,
-    "organizer": null,
-    "source": "下野新聞社",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GbTVWVklwa2Faalg4ZGM2T18xQXZQbFB3RTYwbGxyZlptRnZHRHY0WTIyVjJPVWd2d05GSVplcjdZNHc3SGc1LURxb3E2VGtUZXN6MmF1T1pub28?oc=5",
     "status": "candidate"
   },
   {
@@ -1455,21 +1410,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-dfbe3518fd493b3be7f11d90",
-    "title": "小山市に全国の名店30店舗が集結！ 11月7～8日「小山コーヒーフェスティバル」が開催されます",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-04",
-    "location": null,
-    "organizer": null,
-    "source": "とりぷれ",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94cFdCamVUYkdtclRkQmhuMFJBeUpiNkpEdURzdFNsejBtMlhpQWFhamNoOVNxNmgzQUl6MU1FTThmT19ROGpv?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-144ca32057be2b2c8e8d8d2a",
     "title": "尼崎のARKadeでコーヒー起業家が登壇、試飲と交流会を開催",
     "region": "地域未確認",
@@ -1510,8 +1450,8 @@
     "published_at": "2026-11-25",
     "location": null,
     "organizer": null,
-    "source": "オリコンニュース",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40aV9meUtsN280OTZiTEc0eFdJUTlWellKU3BFNEFRcEc1X3ZmQlNmckhITmNHaE1OWWNVaUtNc00wWUU2T1Z5eWhVVVowN1ZHNGgxMlZjaWFDQQ?oc=5",
+    "source": "時事ドットコム",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DckdiYXBvRzJCd3RKYUkzY3JXZVVPUnFOcGkzcjNXUTQtcjlWM2pMWUt0MEdLeW42aWRVcy1kWFBhbUFiQzVoYnA0M2NGUkQxcTM1UktEbUhPdEpCV3BsSWNVN1JvVGxITFl3?oc=5",
     "status": "candidate"
   },
   {
@@ -1620,6 +1560,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-ca6c416da6d6bdd654cf7c60",
+    "title": "東京を拠点に活動するtodagenが、個展「Life is catchball」を金山ブラジルコーヒーにて開催。石原祐太を迎えた2マンライブも。",
+    "region": "東京",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-15",
+    "location": null,
+    "organizer": null,
+    "source": "LIVERARY",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sU09vYzJGdDltejZrVUI0RlMzTFNRTmNVTTF6Mm5PR0REVlhsRXU1U3oydnpDZk1LekRjRWtkWlhDU3d0MUljUXZRU0t5S3MtTUE?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-2044c3f1e337f8874db7823c",
     "title": "東海オンエアりょうが手掛ける「R COFFEE STAND」が東北初出店！「中テレ祭り2026」に12月5日（土）より2日間限定で登場",
     "region": "地域未確認",
@@ -1677,6 +1632,21 @@
     "organizer": null,
     "source": "江東経済新聞",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRZ2xobGdsZTBpemZDVzZJeWhaT2JDbXVWMGM3VkwtcW01N1M5cEdKT2Jobm5uRmRIV1plbmFDenpSM2JuaEhmNHFJcHBielU?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-60586d9a600b44f7ea22b8f1",
+    "title": "江東・越中島で「コーヒーフェス」 初日は盛況、2日目も販売店に行列",
+    "region": "地域未確認",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-07",
+    "location": null,
+    "organizer": null,
+    "source": "江東経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5VURlbVRKRUZ0TWMtSWdGenNteWxGclVaaVMtY1U1bW55MDlCZ1M3UHhMQ3A0eW82T29YZjRLODJxeEY0elZMcEg1QWZvSmM?oc=5",
     "status": "candidate"
   },
   {
@@ -1886,7 +1856,7 @@
     "location": null,
     "organizer": null,
     "source": "ｄメニューニュース",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkMxajVobTdKM1VfdEdsX3ZVV2k1RkhIaVdqV0JEVGh4b3o0a0dreGtiNEZ5T0JwLU1CRnhtLXhfSm9rUS1QUW0wcFUwY1VLMnFBQXpBa2JRTGpHYXk5QVo0dk5iLWc1cFZRS3JkZmkwdTlhMDdfNngwM2FXQ0xvQ3Vn0gGCAUFVX3lxTE5WQzFqNWhtN0ozVV90R2xfdlVXaTVGSEhpV2pXQkRUaHhvejRrR2t4a2I0RnlPQnAtTUJGeG0teF9Kb2tRLVBRbTBwVTBjVUsycUFBekFrYlFMakdheTlBWjR2TmItZzVwVlFLcmRmaTB1OWEwN182eDAzYVdDTG9DdWc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SemszX25DckNfX2tSZmtYU1M5ZkhhWXlDUlNKNnd4N1JHbkhHUjNVbnV0MFE0NGV5OHhjOVB5X1g2dThfMTBGbllYbW5MS0VkV3d3NjBlbUZDbWx5b0MwUG9hTTZ1U0xYblgyZllxTmQ0STh5NmM4LVhRR1rSAYIBQVVfeXFMTlZDMWo1aG03SjNVX3RHbF92VVdpNUZISGlXaldCRFRoeG96NGtHa3hrYjRGeU9CcC1NQkZ4bS14X0pva1EtUFFtMHBVMGNVSzJxQUF6QWtiUUxqR2F5OUFaNHZOYi1nNXBWUUtyZGZpMHU5YTA3XzZ4MDNhV0NMb0N1Zw?oc=5",
     "status": "candidate"
   },
   {
@@ -2092,7 +2062,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-16",
+    "published_at": "2026-12-20",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
