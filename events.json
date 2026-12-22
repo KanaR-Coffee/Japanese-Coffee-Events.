@@ -1,5 +1,20 @@
 [
   {
+    "id": "news-14743bd918a9586c6c2137fb",
+    "title": "【新潟市西区】新潟大学の学生が運営する“新大生限定”の交流拠点『みらいカフェ』が12月22日にオープン！先着50名限定で「お米2kg」がもらえるキャンペーンを開催",
+    "region": "新潟",
+    "type": "その他",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "date_quality": "inferred_year",
+    "published_at": "2026-12-21",
+    "location": null,
+    "organizer": null,
+    "source": "au Webポータル",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LMVVfTXpKb3c2X0lJTVpQS0ZCUnRKbUg2WW0yR2JTTFIwQ1lYMmxaMDlFUGNyWVpoQmpRdG5YSmV4S1Z1cUNqQUVzR0I3UkhLZng2dElkSUJhZFJWVVMwTUdkNlJmYXFCYXVIYTFB?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-6905e69709a9ba3854f20080",
     "title": "UCCコーヒーアカデミー神戸校、12月24日にクリスマスイベントを開催！コーヒーのふるまいやラテアート体験、ブレンド作り、コーヒーペアリング、豆・雑貨のお得なセールなど無料コンテンツ含む7企画を実施！",
     "region": "兵庫",
@@ -10,8 +25,8 @@
     "published_at": "2026-12-07",
     "location": null,
     "organizer": null,
-    "source": "神戸新聞",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PZGtmRkg0Y0JoZS0yWS0yTWkwc2FRanJ6dk41NXpFVDdUWV9YVU52cGx6NXJOZDhid0MyUE1wVHV3MWttZmp2RXRSZzNpbXJxanBDZUE3M2dnLUZSZjVwTEoyR1ltRjRldWlVRWFFMmM?oc=5",
+    "source": "神戸経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WSlFqQzFoNHJRenpaaXdYMHdCbkc0UVpyU3RucWh6emRFQkhBYTBid2dYRFNQdmp3VjRoZlBnR05hMFJhVzNsWS13aGlncHNo?oc=5",
     "status": "candidate"
   },
   {
@@ -46,13 +61,13 @@
   },
   {
     "id": "news-81e86a83f575ad16f5ff5cc3",
-    "title": "12月26日～31日限定！コーヒー豆のお得な年末フェア、 全国の直営ショップにて開催のお知らせ！",
+    "title": "12月26日～31日限定！コーヒー豆のお得な年末フェア、全国の直営ショップにて開催のお知らせ！",
     "region": "地域未確認",
     "type": "フェスティバル",
     "start_date": "2026-12-26",
     "end_date": "2026-12-31",
     "date_quality": "inferred_year",
-    "published_at": "2026-12-15",
+    "published_at": "2026-12-18",
     "location": null,
     "organizer": null,
     "source": "キーコーヒー株式会社",
@@ -87,21 +102,6 @@
     "organizer": null,
     "source": "公明党",
     "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQOE0yb0cyYjg2OEFIVzFoVTVHM1pqNTFGV01iSnRDVF9UM09MSWJKRURNX0NSRWltV1gtS1YzSjN5Um12cFZ0MVFkZzhtYzJBelhfd2YySkxCX3R2MUY1bnhha0ZBaC1SQ3Btd2NhTk5lSkVfOHlFX25VRVQ1cXUyTlNocVZqNjdRdFpZS1F3NFZCN0syY0FvQ1lKT0hQMnJmcTFxQm5NWDRKMU8wdDJka24waC1oRHFyMldtSFhZQVJqSmdSUno0bmNVQUU2eS1BUXYwSlhCSzhvWHZwZ2luU0libmI5SFJlVUdDYW43Zl8xVXJnZEh4dEI3STA0ODJTUVl1T2tZNUVXdGYwcnFDaGFVNGF0blk1ekNKUEhPdGdjcEtpbW9hRHlmOHJWUTQtMEZCWEtkcFJweHdLSnZPMHZnSV9sRW1qd1c4RFo0bXdMUl9HSEVZa0VBNml0SmhhaGxDQW5EU2c?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-42a38ec377d95563f5ed4a6e",
-    "title": "11/14(土)11/15(日)標高1,300mの天文台に全国から自家焙煎珈琲店が集う『長野コーヒーフェスティバル2026 in 野辺山』ロースター･フード･グッズなど約41店が集結するイベント！コーヒー飲み比べ企画やワークショップも開催＠長野県 南牧村",
-    "region": "長野",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-06",
-    "location": null,
-    "organizer": null,
-    "source": "Web-Komachi",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YWDQ4SWFPTk9wajhFNjJPdHJ1RTctc09JQUlKYVlMb3RjY2tqY1NuYmg0cjJCS0NxWWtMeS1ub0h4TTFsMjE0UmhHN1FJdw?oc=5",
     "status": "candidate"
   },
   {
@@ -240,6 +240,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-0ed761a76d41ad823d6343db",
+    "title": "IMOM COFFEE ROASTERSの平湯千真が抽出競技会「Brewing Junction!」で準優勝。",
+    "region": "地域未確認",
+    "type": "競技会・展示会",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-21",
+    "location": null,
+    "organizer": null,
+    "source": "valuepress",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OZ1hDVVRWM0dRMGNNVHA0dEpQeHo2QnZ5Vlpzb0NZNjR6OUZuREdFWTladlRvdm1mS0JBQjdWVTNUcWN5NV96Y3dTbUdUV0I5Qk43Zkt1dm1xeWc?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-a5a217994561c02de8ae6d27",
     "title": "KAGAWA COFFEE MARKET サンポート高松で初開催 14日と15日 高松市",
     "region": "香川",
@@ -352,7 +367,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-11-12",
+    "published_at": "2026-11-13",
     "location": null,
     "organizer": null,
     "source": "PR TIMES",
@@ -511,7 +526,7 @@
   },
   {
     "id": "news-884045301b1fcbb261f50c0f",
-    "title": "【ららぽーと甲子園】山盛りで1kg超え！安曇野産コシヒカリ「枡ひとすくい500円」や旬のりんご直売！上高地あずさ珈琲×長野県安曇野市の産直イベント『安曇野SUNSUNマルシェ』12/11(金)より開催｜Infoseekニュース",
+    "title": "【ららぽーと甲子園】山盛りで1kg超え！安曇野産コシヒカリ「枡ひとすくい500円」や旬のりんご直売！上高地あずさ珈琲×長野県安曇野市の産直イベント『安曇野SUNSUNマルシェ』12/11(金)より開催",
     "region": "長野",
     "type": "マーケット",
     "start_date": null,
@@ -705,6 +720,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-311d880bbb89c10b327d89d6",
+    "title": "【画像】【埼玉/犬のイベント】生花に彩られたランウェイで愛犬が主役に！「YAMAYO WINTER GARDEN 2026」（ヤマヨカフェ）12/4〜5 5/5 - ライブドアニュース",
+    "region": "地域未確認",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-11-13",
+    "location": null,
+    "organizer": null,
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DUF9XWVJJM0YtZVB0a2ZudmJCdHF2OFlyeXcwNDJuZzBPRzFsMkhqNlJaRzdzdndpaUF2c2ZyYXhON3JDMXpzYVBMd0xmcnd0d0NyWkhVdmpxd01LQVc4ZEFCb09Md2RrNzJsVHV4d2VCMjFaVFFKMWtrakE?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-36cab23a77870c8cb0af98d5",
     "title": "【神戸】無料ふるまいからラテアート体験まで！ UCCコーヒーアカデミーのクリスマスイベント",
     "region": "兵庫",
@@ -716,7 +746,7 @@
     "location": null,
     "organizer": null,
     "source": "ｄメニューニュース",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQalE5dTRCNUFNVkZmeFhGREJLNlloTmxfbFp6SFRuUHFVTHJISExZbUdTTkVYcThZME1VQ3FIcGYzdjNMTUZMenpqYTRabXhWNnNrN3VfWkFfQ0VnOVAwUUdHZzhxM3lOZGlRWlhqZXlGOG9CcVpXaUJiTnR3Y1prM3JR0gGCAUFVX3lxTFBqUTl1NEI1QU1WRmZ4WEZEQks2WWhObF9sWnpIVG5QcVVMckhITFltR1NORVhxOFkwTVVDcUhwZjN2M0xNRkx6emphNFpteFY2c2s3dV9aQV9DRWc5UDBRR0dnOHEzeU5kaVFaWGpleUY4b0JxWldpQmJOdHdjWmszclE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxbGdRckZReWFOdl9LMGZ5am96c056dHNSRUZfS0FvQjlTSHZ0a2xrdlFmRWhFNmpJclhydUlKNEpRVHpUaHlOaDhWaGVkU2E2NkROQTRHTmdNc0RGSTI5V0ZaV2hMUFZhdWJuZUZ1S1JRakF0VmNuYkp0WlnSAYIBQVVfeXFMUGpROXU0QjVBTVZGZnhYRkRCSzZZaE5sX2xaekhUblBxVUxySEhMWW1HU05FWHE4WTBNVUNxSHBmM3YzTE1GTHp6amE0Wm14VjZzazd1X1pBX0NFZzlQMFFHR2c4cTN5TmRpUVpYamV5RjhvQnFaV2lCYk50d2NaazNyUQ?oc=5",
     "status": "candidate"
   },
   {
@@ -780,6 +810,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-be177975c4abfc5309da19e9",
+    "title": "アジア最大級のコーヒー関連展示会・SCAJに光選別機を出展／サタケ",
+    "region": "地域未確認",
+    "type": "競技会・展示会",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-07",
+    "location": null,
+    "organizer": null,
+    "source": "農経しんぽう",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VTzJLOTJDbkd5dTA5a0p5THRjUzZrTTBqb0E2bW90OGRCX3F2RlJsSlc0WGtXdEk3X3BiV0tEZ0ZqZW1S?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-f0d36cce0839fec2609bf6ed",
     "title": "アジア最大級のスペシャルティコーヒーイベント「SCAJ2026」に10万人超 4日間で過去最多の来場者",
     "region": "地域未確認",
@@ -837,21 +882,6 @@
     "organizer": null,
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0thcExOYVg4d1NIcEtRaHNNNkYxV0JDSGJJSGRNQjk3SjkyaGh4X3hNUUlFdVBGaXJvU0drZldSbzBlTnJyVDlZSGg0TFVDcE1HZmwxTHphYjU4NktETzEtOGgxQjlTNlRYbmMwcTI1RUQ1SlM2T1BYTFo3czFxWXpwek1TNmxCS2dTejFR?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-b30c9b9fbd580c8c78178a8c",
-    "title": "コーヒー、音楽、お笑いが川越のお寺に集結！『川越コーヒーフェスティバル2026』開催！タイムテーブルも発表",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-06",
-    "location": null,
-    "organizer": null,
-    "source": "エンタメ特化型情報メディア スパイス",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tLU1OTHhGX1JiSW1oMC14bmtrZkFMeEJ4aEtNOWpCX2ZCVjg4bmxBRVZWT0ZMQkZSMnI5cjV1ZXA2OHhuLU5XOHRYRDVzQjTSAVRBVV95cUxPc1RYcWdFMUo1NnpHOUFacEVQR2txNkNyY19tbTJYQW9WSGFEN0tCVllkaUF6cWhCb0N3bFc4bGlYSHJLVzNqRkRfUWhydnhjTFZPY1Q?oc=5",
     "status": "candidate"
   },
   {
@@ -985,8 +1015,8 @@
     "published_at": "2026-11-24",
     "location": null,
     "organizer": null,
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55NUhrdE9JSHl1SUZsREV0VEtPMW44ckN4OVBnQkJ0VVNITkdPM3I5amkyZS13aVVnWnpkeDZZOVczTE9pZ2Vac1J4ZUpXNGhvR2hYTDE2dDVZb2lTMWRWMlJQVHpZVjZoVEMw?oc=5",
+    "source": "神戸新聞",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtYjdtZlpWRGxoLTNVVnUyVlZ6R1dnWGxqRktMOTYySXd3dDBHaDExeTVmdldFT3RSMHoteGJhbjFNOG0ySVl6YlhCdW9lRXZTOW5EbHRNSjlIXy1saGdyWER6dE9BbTBLTU1XTWNIc2Y?oc=5",
     "status": "candidate"
   },
   {
@@ -1065,6 +1095,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-8879d742e9846ff06fca574b",
+    "title": "サウナ室に広がる、芳醇なコーヒーの香り。好評につき今年も『エスプレッソロウリュ』開催【愛媛県 喜助の湯】",
+    "region": "愛媛",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-21",
+    "location": null,
+    "organizer": null,
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42dzhFRTBhZFVQZEdITTNBT1Z6ejRNZ0dzWXVpQnE2WFprQlJlUDYzOWpjUzEtRWJqakU3aUVBajROdWx2S2JfM09yXzZueGE0MGRPdkZfREptdUVTc3ZsXzZ3Qlo4aElsd256NG1VZHc5a0RCTmpuN1V3?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-147830ace19c4752f5f61835",
     "title": "サンポート高松で「カガワコーヒーマーケット」 50周年タウン誌が企画",
     "region": "香川",
@@ -1121,7 +1166,7 @@
     "location": null,
     "organizer": null,
     "source": "ニコニコニュース",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISzdaemIxS0F4TGtpR3gya3hURXVBV2Q4RUxyRlJ1RkxDM0ZIN0VjVVl5alQ0SWE1djNkMkNpeGpNenVqZmFBUTFjWkZLWGZ4M1pCNw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43Z3lwVWI1QWpPSzRRQ3YxZHktQ0t0eGZtRjVmazBFdXdwSXh2eWtET0dmQWd6NWZCOTFFazI3U2NGMzdmLXd2UFBadHhkUHk0REFFTzktUW5DbHRBMlk4bG0wNDU4TzExOGV4cTE5MWkyazh1REtpZk0tSQ?oc=5",
     "status": "candidate"
   },
   {
@@ -1137,21 +1182,6 @@
     "organizer": null,
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96cXJMVmZfbWNkQjNWWFlMRGcwWGtBbjJfRU9lSTltaHVNb1VINTZYXzRHZVNxZGFrTE9zbm9mWGV4OGNLQkhmenJIdlZhZzJYbXpYcE1fODQtek5Ma3piV3NRSEt4U3RQMHZUdG1ZSVZoTEdSZVV1WnNXTml0czA?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-6f60021e8b654c44f6d21da7",
-    "title": "一流バリスタと“対話”し…コーヒーの新たな魅力発見！豆の価格高騰する中…珈琲マルシェ開催",
-    "region": "地域未確認",
-    "type": "マーケット",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-06",
-    "location": null,
-    "organizer": null,
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUXEzYmpkZVVzU1JwTlJPbzhnTDZ1amZGQmVLTVZuVDZRdDV6ZE5md2NKalpJVE4wSHRJcTRYODl0M0NkS0xfZFhBajlfam5FMjh5eXNQUmRvOWZoRTFSQ1JES3pZUWhxWmNJMk9WQ2JGcTJmVWV3VUhVcmpCbGs?oc=5",
     "status": "candidate"
   },
   {
@@ -1450,8 +1480,8 @@
     "published_at": "2026-11-25",
     "location": null,
     "organizer": null,
-    "source": "オリコンニュース",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40aV9meUtsN280OTZiTEc0eFdJUTlWellKU3BFNEFRcEc1X3ZmQlNmckhITmNHaE1OWWNVaUtNc00wWUU2T1Z5eWhVVVowN1ZHNGgxMlZjaWFDQQ?oc=5",
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mX2h1RHMyT2doaU1kRTdlbmlqdnBrM0JBY05wb01PdElUQnNpRDFkbS03ZHBEc2tMSHlmTG1meUNZUWFCNVVPcVplVk9Va0J0eHdYeDNtTFlkdXZCZzF2X0FZQQ?oc=5",
     "status": "candidate"
   },
   {
@@ -1481,7 +1511,7 @@
     "location": null,
     "organizer": null,
     "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hOWdvakRrQmViSmF0QzBxMnp0RXBhUXREYk9nLWZMZkpTWk11aU83M1U1YTU5bnpJUTF5WXMweDN5blk5ZWhTRkE3TDJGQ3BBclQwZXVxd0N2Y0VHV1FpTTYxS1JmbWNlNGc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1leFRiUEhlT0FpYUpWV3NMMHFnRm9zRDZoTlNpYW44Q2RzaWdfMERFOW1nQnYxQ0VaZ2h0N1JfMkNwQi1vcEYza0tONi1xd2JzS3RRZkdUV0p3VVBRV24yRDNHMGtvd1ZBR3M4?oc=5",
     "status": "candidate"
   },
   {
@@ -1560,21 +1590,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-1e23215c6e0e37b64836edbd",
-    "title": "毎年3万人が訪れる『Sapporo珈琲マルシェ2026』31の名店集合！限定豆や“ゲイシャ”ソフトクリーム…日本一のバリスタと話して味わう一杯【丸井今井札幌】",
-    "region": "北海道",
-    "type": "マーケット",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-06",
-    "location": null,
-    "organizer": null,
-    "source": "SASARU",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HemJoQ2w5MnZydldWX3lRMlhmMFR6ZU96ZDNWMzhqSnNDbzFwYVdDZWxHdXRuWHl2ZHM4UmpVQmZxcHVfVTROYmE1Rm5ydFdCekpiR0tFYXc4MjNoa2FF?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-0fe12e309d9eaca4ad943c6e",
     "title": "水素を使って焙煎するコーヒーも…“水素のある暮らし”の体験イベント トヨタとBMWが共同で企画し燃料電池車の展示も",
     "region": "地域未確認",
@@ -1585,8 +1600,8 @@
     "published_at": "2026-12-13",
     "location": null,
     "organizer": null,
-    "source": "ｄメニューニュース",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEtlazlDbkVyVEp0YmlnVkMydEl0bFFKRXhHVDhCd2x0M19YUFd1VFZkNXA4MjJTMHNGMGVvYzlVeG40cUpMd20xalh0NXBGczRPSGg5UHNCUTlYMFpRRVNvWlNyazVtT3hKaHFYaHZiR244b09LQnlJeV8zRlJRblN6cm9pOGdUb0HSAY8BQVVfeXFMTW1rUmx4OTFIUnlXZjZKeEhBYUltTS1PUWdFdDQ2V3B6T3dUSThkZnVoMGdZWTl1bVZpeTV1c2RjUld5U3ZaVTJLLXAxRHpnak1iVFFWZURqUkR1VVJwZGlPR3VsQWxwcU5OeGlYS0FyQ1RYa0F2dUVLQl9SV0FuYjZjeTJsZk16bE1YUUZlT0E?oc=5",
+    "source": "locipo.jp",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OWFZwalB2akplTkJ0MmlCNXBqeEptWmZrQlRMN0F6MFhZUEctRzhxbHVWUi00ZlRXQ0N6NTVMcXhhNEw5cVFQWXlpQXBzT3R4bm96UmUzTUZKbG9UVVBWek50QnlOeXhWRkNFcllGOA?oc=5",
     "status": "candidate"
   },
   {
@@ -1755,6 +1770,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-1b3c10facb0a075b5819f654",
+    "title": "発酵ワークショップ 淹れて知る奥深いコーヒー ～いつもの道具でおいしい一杯を～｜レッツエンジョイ東京",
+    "region": "東京",
+    "type": "セミナー・体験",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-11-22",
+    "location": null,
+    "organizer": null,
+    "source": "レッツエンジョイ東京",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0ckh3YUI0NlotNjZobVFackw4QlpnTkZONVZGWmhVelRwM0dMenJWNEhuSllEMm1abVRQYTJqX0IxbmNsdTh5Xzg4enlERlJxNHc?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-09a5d1ddd0acc1a64d43b406",
     "title": "県産コーヒーの魅力発信 恩納村でイベント 試飲や焙煎体験 味と香り楽しむ",
     "region": "地域未確認",
@@ -1871,7 +1901,7 @@
     "location": null,
     "organizer": null,
     "source": "株式会社モーターマガジン社",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEZyRndqaV9rd0ZtRXVCRjZyVzJvRkl6MUdYWnNlNWFJTXl0Y3c2eU1TVDVmUGRqRUItTFlxUnNHWUxrNGhhcGR0WVFaY0VoWl9ZMm1VVk9KeFJPNEotQ092WVd0ZXZIVFRDVGc1eDg0c3BBQzBYYWd2eDQ5dU5GcFJHTThCWm8zNm42M0FPa0JkaUt3b2w1MjFxUWVUTno0WUE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XOFJaLXNYaW5mMEc3WV80WDNjVDl4M2lJSnA5a3NRRDI0TVAzWEJFMGR1Mi1naEpnLTlua0p1WVFXaVlQU2l5TDJmU1FYbzFHZTQ0MWZqNHhlc21YVk81N0dpeldURUlQ?oc=5",
     "status": "candidate"
   },
   {
@@ -1902,6 +1932,21 @@
     "organizer": null,
     "source": "Myfunaねっと",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LeHprZDIycEVxLXI2U1RFTXV6akUxT2Q1OWVxbjJaVGNfVWZReVl3N1VaSy1mWlA0a2tpRzN0YkZGXzFrUHVyc2NEYkNnWWYtWGlycTV3?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-fe6f27e5d5d085cc2ad51776",
+    "title": "過去のセミナーで使用したコーヒー豆（写真提供＝UCCジャパン）",
+    "region": "地域未確認",
+    "type": "セミナー・体験",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-09",
+    "location": null,
+    "organizer": null,
+    "source": "神戸経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xTHhDTXpLQ2E3RS1fejJ2QmFrT1RVbkZLeXM4NXc4bWdFNW5ZaUNpUjIwb2ttLUlLY0dYWmtkV0wyQXNsTndRV09WaFdPZExiengw?oc=5",
     "status": "candidate"
   },
   {
@@ -1972,11 +2017,11 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-11-23",
+    "published_at": "2026-12-21",
     "location": null,
     "organizer": null,
     "source": "NCC長崎文化放送",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mQWFOSVhKQk9xT3hBSFotVkU3RHVxanpvX1FOT0VHRGRTdUNYcmx2UFZnODFGM2ZTX1dMVWpleUxRcHlwelYwcmYwenpTcVRseHRsT25UVDZncUxzQ3ZpbXRiV1g?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqTzNqSFByT2hhNlJxajNZVHFXYlg5QjRIZUhydUFobTVyWmpldFI2UXp3dkJpdHI3NktFY3JfdU1BR1hEVXgwMV84QXdzellXSkoyN0xFX2FjMWU1bVdDSUxQQjFwdTJz?oc=5",
     "status": "candidate"
   },
   {
