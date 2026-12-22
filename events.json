@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-14743bd918a9586c6c2137fb",
-    "title": "【新潟市西区】新潟大学の学生が運営する“新大生限定”の交流拠点『みらいカフェ』が12月22日にオープン！先着50名限定で「お米2kg」がもらえるキャンペーンを開催",
-    "region": "新潟",
-    "type": "その他",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-22",
-    "date_quality": "inferred_year",
-    "published_at": "2026-12-21",
-    "location": null,
-    "organizer": null,
-    "source": "au Webポータル",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LMVVfTXpKb3c2X0lJTVpQS0ZCUnRKbUg2WW0yR2JTTFIwQ1lYMmxaMDlFUGNyWVpoQmpRdG5YSmV4S1Z1cUNqQUVzR0I3UkhLZng2dElkSUJhZFJWVVMwTUdkNlJmYXFCYXVIYTFB?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-6905e69709a9ba3854f20080",
     "title": "UCCコーヒーアカデミー神戸校、12月24日にクリスマスイベントを開催！コーヒーのふるまいやラテアート体験、ブレンド作り、コーヒーペアリング、豆・雑貨のお得なセールなど無料コンテンツ含む7企画を実施！",
     "region": "兵庫",
@@ -25,8 +10,8 @@
     "published_at": "2026-12-07",
     "location": null,
     "organizer": null,
-    "source": "神戸経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WSlFqQzFoNHJRenpaaXdYMHdCbkc0UVpyU3RucWh6emRFQkhBYTBid2dYRFNQdmp3VjRoZlBnR05hMFJhVzNsWS13aGlncHNo?oc=5",
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5ZFU0d2pwNnpIeHoxdThIdXhLX2ZCUFpfd19KTlhEQ2VkbnlJNUJjQzdFdkJTUGREMWhrdnIzVGExUHRaRUJKOWVYUXNwZWY4ZmRZRGZrd0VvVHFFVXdUNGJHdE5mbmdvRHow?oc=5",
     "status": "candidate"
   },
   {
@@ -37,7 +22,7 @@
     "start_date": "2026-12-25",
     "end_date": "2026-12-25",
     "date_quality": "inferred_year",
-    "published_at": "2026-12-15",
+    "published_at": "2026-12-22",
     "location": null,
     "organizer": null,
     "source": "Dellows News",
@@ -56,7 +41,7 @@
     "location": null,
     "organizer": null,
     "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Pb3NHY1hjS05QSGJPZWpFTnZvRVg0Yy0tME15Nmp5dGpOLXpuSnpDWGtneVdxNTZFRWkyMXFPYWxLQ2hnVGtqc0dmaGhVNk1TMWVoaElmektad1QzQVlTa0o2Q0VsWHdzSnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IczNtVUw1dnptbDcyZi1xUERJajZQSWVhRWxHd0dHc29rTWZHZXNNRHp6dzNBak5HalZVSEF6QVppYV9Ta011TThfOHMyQ3hwME1GUm9SMGk2QWR6TUFJSE1CX0J5UWJyaURz?oc=5",
     "status": "candidate"
   },
   {
@@ -162,6 +147,21 @@
     "organizer": null,
     "source": "Web-Komachi",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53X2diWXFyNWZheldJR0RLMlBrRV9pMlE2N09Sc1liTU5EeDRsUFdLWGEwVEQ2OXdMb1VQakhyTnhYaGFjelQ2S2JJMHQ5QQ?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-677b6c92743274817ee01e6b",
+    "title": "12/4(金)発売 全自動コーヒーマシン 「JURA E8」体験イベント | 蔦屋家電＋ 二子玉川家電",
+    "region": "地域未確認",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-04",
+    "location": null,
+    "organizer": null,
+    "source": "蔦屋書店ポータル",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTlMZU50Vk84WnBNeDkzSEhxNGNYa3dZdUNBUXUwQUM1SzFGaFc1TnZySlR1NUJyVU1ueXU0eG5YdHBhS1ZjOE51UWtia0d5NTBma1R2dHpucU9LSHdVY0VxOTBUODFLb2g4eU01UVJuMU56OGYzRjNYVk5KV1FldVQ2ZlhqQ3BZQXhjSlduUVkyYWs?oc=5",
     "status": "candidate"
   },
   {
@@ -330,6 +330,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-336f09f716036725115e1868",
+    "title": "「傾聴×カフェ」熊本地震被災者の孤立防ぐ交流イベント考案…東京進学の大学生、祖母の一言きっかけに（読売新聞オンライン）",
+    "region": "東京",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-18",
+    "location": null,
+    "organizer": null,
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXN0NnU0doajBacmNDWlFyWWcwWUxlWWJJcm5vVlNhcXdYUGlJMUU3bXByakF6ZHBHcVQ4aml0WFhYNUxnUG95LUZWQk1icXltLWExaHNkVHZzRmFiZE8wSFg1UUZLLXRtOUxNUW40dEZxd1oyaXVJMGs5ZEYtYXc?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-b2d8653b099a066969099056",
     "title": "「地域で働く人材育てたい」カフェ経営のノウハウ学ぶ講座 来春、奈良で開催",
     "region": "奈良",
@@ -447,21 +462,6 @@
     "organizer": null,
     "source": "ｄメニューニュース",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYThBMDRWMTVCZFU1LVEtRUw2ZlhWRzQtdDRreWF3UzMxdHp2azZ5dVdXa1pVYkd4MWJ3TS1sSHQ3Y1BjOGN5dkpNLU5rNk1sUHM4VkU3UkxRUFFlWjZIVllkS2VHd3ltVzVoYlF0OHpuN3hSeFlwLXhRcG9VOFJ1THJYc9IBf0FVX3lxTE00WEkzM19iQVdyMVBaNUYxNDd2QzNSV2xxMHBaY0dkZUxOS1U1STNwSkRzWHIzVTdJQmx4U3pWSHBFZTdtV3B4Vk81Vy1SbWRIXzVJSDFLdkl6NklUY2ZFY0Y5cWVaRWhlZGdzbHV1QzNqdHpzMHFaNkc3b2RXbkU?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-bed78c932efed234adc807d4",
-    "title": "【1F 催事】『HiTo Coffee Beans』 枚方に期間限定出店！！ オリジナルコーヒー 文具もおもちいたします。 | イベント | 枚方T-SITE",
-    "region": "地域未確認",
-    "type": "ポップアップ",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-07",
-    "location": null,
-    "organizer": null,
-    "source": "蔦屋書店ポータル",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZMWl0XzEyNy1JaDFheUM5aFhvbHBOTW5oODNGSC0yLXIzZXF3eU01M2MtY0RRQ0YyRzA5REdOX1JoMVpqa2lpVHBqTEZuWFE1UHFMaDNCdlJNMXg0eWpsWkNwVEdrc0E1NDcxV2tmUF9ERVcz?oc=5",
     "status": "candidate"
   },
   {
@@ -720,6 +720,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-54c2b1568de0f362702047df",
+    "title": "【無料・飲み放題】ウガンダ産フェアトレードコーヒーの無料試飲会を開催！",
+    "region": "地域未確認",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-11-19",
+    "location": null,
+    "organizer": null,
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSRzdobm9URGpkQW9EWWJ6aTZTUlkzeXpnTGFVTmF5NDV1eVNvTHN5YXF5dHEzWGo1VUJ2WWhGeG84RGUtblNLWlpxcTdVOGxNZHFsS09TYk1ORjRwaU5WUXU2MnpSYzI2Zy1V?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-311d880bbb89c10b327d89d6",
     "title": "【画像】【埼玉/犬のイベント】生花に彩られたランウェイで愛犬が主役に！「YAMAYO WINTER GARDEN 2026」（ヤマヨカフェ）12/4〜5 5/5 - ライブドアニュース",
     "region": "地域未確認",
@@ -852,6 +867,21 @@
     "organizer": null,
     "source": "蔦屋書店ポータル",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZYXMtSGliWXBPLVFLbkIwYTNrU19hY3hGWnJsR3dPblRqM2RTMEtJZTB6VVh3eXBRbnNGWG9mNDI4UUVCNW5RUExrUndja0RGeEtlamREb185d1M0Y3MtWTNtMDhmUVZERks2NDFuRGZJNHdrV1l1RElR?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-a6966f19c93f1c04f838742e",
+    "title": "キーコーヒー、高校生向けにコーヒーセミナー開催 ペーパードリップの実習で喫茶文化の魅力伝える",
+    "region": "地域未確認",
+    "type": "セミナー・体験",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-22",
+    "location": null,
+    "organizer": null,
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTVHbkVhem5tZkNRb2hGd2l3TlozSGRNYlRTcWxIbFVEUFN6TjVxNlo1eWpKcjF2V3dKaE9zWVNwUGRXR1dCdVNrQ01WVERiTEg0dTJJWkVGY3FFVE9yREpGVGVadzA0QWM1WmdtMEZ4TmRvOGkxZ1hTellhUG9qbGszcnFlc2RMR3Z2am13?oc=5",
     "status": "candidate"
   },
   {
@@ -1166,7 +1196,7 @@
     "location": null,
     "organizer": null,
     "source": "ニコニコニュース",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43Z3lwVWI1QWpPSzRRQ3YxZHktQ0t0eGZtRjVmazBFdXdwSXh2eWtET0dmQWd6NWZCOTFFazI3U2NGMzdmLXd2UFBadHhkUHk0REFFTzktUW5DbHRBMlk4bG0wNDU4TzExOGV4cTE5MWkyazh1REtpZk0tSQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISzdaemIxS0F4TGtpR3gya3hURXVBV2Q4RUxyRlJ1RkxDM0ZIN0VjVVl5alQ0SWE1djNkMkNpeGpNenVqZmFBUTFjWkZLWGZ4M1pCNw?oc=5",
     "status": "candidate"
   },
   {
@@ -1351,7 +1381,7 @@
   },
   {
     "id": "news-692227e2982e5eb95991d855",
-    "title": "千葉・登渡神社の境内で本とコーヒーのイベント 文化財親しむ入り口に (みんなの経済新聞ネットワーク)",
+    "title": "千葉・登渡神社の境内で本とコーヒーのイベント 文化財親しむ入り口に（みんなの経済新聞ネットワーク）",
     "region": "地域未確認",
     "type": "その他",
     "start_date": null,
@@ -1361,7 +1391,7 @@
     "location": null,
     "organizer": null,
     "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWVVR01yXzNWMmtDelZhQlVOVEpSaGZtS3ladkY4WmlKRjBwQ3J5S2F3THctSlRBOVppb2Y5dC1wd28ybkZOSnp6Nk5Xeno1UktDRU9hSWZNb0REUkRXNXk3RjhacUVVN2YwTkRWdWY4aGprVTdtRW8yZ09JRkhJMUNiamtBTHRsVTBmZzVn?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11bTdXdmlpendHV19zVDE2NXRiQ3BUYlU0VlZhVk9pM254OVljdlBKR2FheUdaZ3Z2SUtqclNKeHN6eGdNZ3oyTUdjdUg1UGw0a0pCcEhYaWJwajN0TWtWcE9LZkNTVmFCM0QzZVVhdklMNm0yS1ZrQ2Q1MGlOVzQ?oc=5",
     "status": "candidate"
   },
   {
@@ -1425,18 +1455,18 @@
     "status": "candidate"
   },
   {
-    "id": "news-8a6e490ed2654452495ed64a",
-    "title": "小山コーヒーフェス2026が開催！北海道から沖縄まで全国の人気コーヒーショップが栃木に集結！（Kae） - エキスパート",
-    "region": "北海道",
-    "type": "フェスティバル",
+    "id": "news-709a2e823d821e36fc777c34",
+    "title": "対話から学ぶ「学藝カフェ」 第5回イベントの開催",
+    "region": "地域未確認",
+    "type": "その他",
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-11-07",
+    "published_at": "2026-12-22",
     "location": null,
     "organizer": null,
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWZDR3ZUSUhSVGxQa0NhLXRnVk5WX2REREFMUnFBY1IzMFhtWXJiLTFqSV9ja2JaS2pMWXBnY2RweEZmU2UxMFhGSVVRQVFINGhzc1FVd3o1U1p0YldiRGxmRW1JNWdITVpkei1zOGtaam5RVDNFbi1NTF9MN291UUNHTl9KQjk2?oc=5",
+    "source": "京都市",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QWS1JakhtQkRybldDWUFDY2xYeksxei1EbEdqcEp0enNSOFJ2VHZxTkhmN21XSmxRXy1Nd3dkVlNDU2ZmQ1lkUzlKY0cxZjJvcGh5RTVBVFd4cDJxeGFPcjNKemM4X2M?oc=5",
     "status": "candidate"
   },
   {
@@ -1481,7 +1511,7 @@
     "location": null,
     "organizer": null,
     "source": "ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mX2h1RHMyT2doaU1kRTdlbmlqdnBrM0JBY05wb01PdElUQnNpRDFkbS03ZHBEc2tMSHlmTG1meUNZUWFCNVVPcVplVk9Va0J0eHdYeDNtTFlkdXZCZzF2X0FZQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qTjQwc09WdHo5b3ltbXRoSGxBb21OY1dsUUo2ZGg1RmhXU2N0ZEV6eXpWQXZWLUFMMmd3MzFIVjNIN1JNS0pGYmZhVjV6Ylh0dVU1VnRJbUtjWGd2dWNXVjlrVndYemVIVXl0b3FJU3J1TEs0dEhyUURNSkg?oc=5",
     "status": "candidate"
   },
   {
@@ -1690,8 +1720,8 @@
     "published_at": "2026-11-25",
     "location": null,
     "organizer": null,
-    "source": "浜松経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUOWtMaWhEVGRKMXlRc2FsNlVWXzgyUE9kdU5TcGZsX3ZoQk4xWVJqQXo3MTVleWkxQk1iNkFLc0liMnlDV0tURHJaZnJmRFpBWHRCczZR?oc=5",
+    "source": "ｄメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVNUJKNFBvUzB4bDJWSk1BLWpTcjJlcXhxcGNxUEVsV3N0SGQ2MW9NT0NYMFh6eHN2dkVhRXVpRW5NTjZWZVRQRXJYSkxIMEVFLUJGd1BMTWNiZDI2blRScWVWQkJ4bTEtRnhDakZrNWNiNnZjM3UxMkJLUG5RSG_SAYQBQVVfeXFMT1hCM0M4Z2EwNWthSEYzT3g0eUlIaFRqQUp4M0swOUY0VnZ5ZnN2Sms0TWx3NXBVQWtzSHk5aXhfM3hkbEwxTnhYbjQyaWFiMDZfc2pPOHNURGxDTXhraWxJc3hRWkRGTTF0RDhWUzlrbV84bUctUVZBYmhzMGFGTDhTbDhU?oc=5",
     "status": "candidate"
   },
   {
@@ -1977,21 +2007,6 @@
     "organizer": null,
     "source": "ひなた宮崎経済新聞",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14NEpNUW9QanhpdUVYak1hcXpGWUQwaEhrR1pmbTVMR1dObXdUdnVQMzVUNzFIZy1Ccy10bHBRdnZtV0ZPU3k2R3k2UmhiSC1JNG9MdQ?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-22da933367537964d918b1b3",
-    "title": "錦糸公園で「すみだコーヒーフェス」開幕 快晴の下、各店に行列",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-07",
-    "location": null,
-    "organizer": null,
-    "source": "すみだ経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HQ2hqcEphd25wcm9IMzIxQWtnaUV2TFR1NHhJU3dXdjFTU1k5VzRHMUVhQ3dwUFB0bXdwQkh5bm1YN0NLTTlLWThGYnRsaFVXZ3c?oc=5",
     "status": "candidate"
   },
   {
