@@ -420,6 +420,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-34293e29eddec36ea3d8af96",
+    "title": "『2016/(ニーゼロイチロク)』の10周年イベントにお邪魔してきました！【福岡】姪浜 fremtidenのハイセンスな空間でいただくCOFFEE COUNTYのコーヒーも",
+    "region": "地域未確認",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-21",
+    "location": null,
+    "organizer": null,
+    "source": "LEE",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12c1F5bVFkZ296TFNKbmJONVkxRnVFSnRIUjNqT2FvaUtWNE1IU0dKSEpNOGQwSWllOHJDMHRUZnEyZ3FtVmFwS21tb1dWZ3pYa3c?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-e682300ff724a98096a9f4a6",
     "title": "【11/28・29】岡山城で「おかやま珈琲時間2026」開催！岡山県内外のロースタリーのコーヒーほか、グルメやグッズ販売も",
     "region": "岡山",
@@ -720,6 +735,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-056bf90903f6e5a8dfcc8f50",
+    "title": "【東京・世田谷】夜カフェでグアテマラの秘境へ。株式会社ONsが「チコフ農園オンラインツアー」を11月16日(月)に開催！",
+    "region": "東京",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-23",
+    "location": null,
+    "organizer": null,
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEtlRXZ6RFRDblZkOFNwZkFnc09pam1INUd5OTZLM3MyWGkzanNtMDNnUF9CaU9UZUs1Q1RYY1VvZVpqcjJjT1N2SFhhOFlGMXc5VVJpNmZRQ05POHZObXdSdzZOZDAtVmsybnVlOV8zb1ZJNTBtYlVaQTU2ZjU2WHI5bnJuYWdneEpFb1JR?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-54c2b1568de0f362702047df",
     "title": "【無料・飲み放題】ウガンダ産フェアトレードコーヒーの無料試飲会を開催！",
     "region": "地域未確認",
@@ -747,6 +777,36 @@
     "organizer": null,
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DUF9XWVJJM0YtZVB0a2ZudmJCdHF2OFlyeXcwNDJuZzBPRzFsMkhqNlJaRzdzdndpaUF2c2ZyYXhON3JDMXpzYVBMd0xmcnd0d0NyWkhVdmpxd01LQVc4ZEFCb09Md2RrNzJsVHV4d2VCMjFaVFFKMWtrakE?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-ae9819f61367f98ad1bddf43",
+    "title": "【画像】アジア最大級のスペシャルティコーヒーイベント「SCAJ2026」に10万人超 4日間で過去最多の来場者 2/2",
+    "region": "地域未確認",
+    "type": "競技会・展示会",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-11-11",
+    "location": null,
+    "organizer": null,
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iNmRMVzBfYjQ5SGhzLXlIclhfV0pKY29JaXFZVjJCYjFuRkxxSmxwdjd5VDA5Q1ZtSjNaQVU5SHNHQThYcXloTFVyeDZXWUZOT3hBcWZ5T0xVVl9ZdUJqNFFRcnM3bnAwX2owTXRUYmstVmwzYXBkQ3VuTTQ?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-988fe306dca7ea1a74ac3966",
+    "title": "【画像】キーコーヒー、高校生向けにコーヒーセミナー開催 ペーパードリップの実習で喫茶文化の魅力伝える 1/4",
+    "region": "地域未確認",
+    "type": "セミナー・体験",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-22",
+    "location": null,
+    "organizer": null,
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yenMzWHRjR3F2aFI1QkRzSFVrVjNUYUdlbW0tZERta2w2cWlNc3NScnVHSHZfTXhrZnlBVnlIcmFZRVJTZDctZlhUeW5EdFNOQm9OVEZDT0w2MWdVWC1XYWtfVW54bHNsRzZJSXdOZ0pnVkpWdHpQRHJMMWE?oc=5",
     "status": "candidate"
   },
   {
@@ -975,36 +1035,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-117d76977040312b550ec154",
-    "title": "コーヒーの香り、街に笑顔 松本・花時計公園でフェス",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-08",
-    "location": null,
-    "organizer": null,
-    "source": "市民タイムス",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwbWlsWENSYlkydXhqVks2bElMZXNPV084bFB6YWNsWGdiX3dScjZkVjdudU9xOE13Q1B1ODBtZG0zQkQxVTZXTzM0S1R5by1SV0l3b1NBazBOSzBybkc5Qno0azc?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-9434e21df419e9ebdadf0702",
-    "title": "コーヒーの香り、街に笑顔 長野県松本市の花時計公園でフェス（市民タイムスWEB）",
-    "region": "長野",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-08",
-    "location": null,
-    "organizer": null,
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qUjhzanJGMnlMRm9vZE9Cb0VNQndtakxBdzl1NHNOcmJ1NWowUFdfNUNiUS1rUUxUQWhTR0JXOXJQekpWNnRNNFdVd1pWZll0WEk2WjU5UHlwcjFxZUozci15MW9OSFNnOU9uZ1lRUU9UTENlT01sZnd0b1NySFk?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-dffea757fdb810f81331f04e",
     "title": "コーヒーの香りや味わいの違いを飲み比べできる『UCC おうちでハンドドリップしよう ワークショップ』を有明・六本木で開催！",
     "region": "東京",
@@ -1200,6 +1230,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-dc7955c6b6efaf2ca8699130",
+    "title": "ベイステージ横浜432 珈琲店主がドリップ講座 自治会主催イベントで",
+    "region": "神奈川",
+    "type": "セミナー・体験",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-24",
+    "location": null,
+    "organizer": null,
+    "source": "タウンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83RFJXM3pCcHdJSDNmejdFYzF2Y2hTcmJJWkt5Q2d2MVE2NDdieWtLc2dYUDhjVE1Sd09SNWU2ZlE1b2NIcUs5V2xZWXVwTjNxSEpDb3gwbmx0ZXRfcHl5VE51c1A?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-a2afdbf274828a152b3fd046",
     "title": "リラックマとコラボ！ 岡山市のブックカフェで県内初開催 コラボスイーツや限定グッズも（KSB瀬戸内海放送）",
     "region": "岡山",
@@ -1257,6 +1302,21 @@
     "organizer": null,
     "source": "京都新聞デジタル",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNTThaWVFMYl9mb2N2MFU5ZDAzWEtOMEFSc0dRQ2FJVDZQSmU2RHkyRFprUGpVNjRzLVNHWHFEV0ZGWnByX3ZkbDJDVktHeXBKT3E3WTkwMFQ?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-ae888b4abcbbb34032a5d242",
+    "title": "佼成学園女子高校でコーヒーセミナー／キーコーヒー",
+    "region": "地域未確認",
+    "type": "セミナー・体験",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-11",
+    "location": null,
+    "organizer": null,
+    "source": "フードウイークリーWEB",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VVldmN3BPaDVPOFNWMzBCa0dZWm9TNFQyTE8tb1d3NEFRWUZYdV91XzlrOGRCNHhOcWdaQVRBbUMtUEF1dDZZXzhyLUpwaWVo?oc=5",
     "status": "candidate"
   },
   {
@@ -1381,7 +1441,7 @@
   },
   {
     "id": "news-692227e2982e5eb95991d855",
-    "title": "千葉・登渡神社の境内で本とコーヒーのイベント 文化財親しむ入り口に（みんなの経済新聞ネットワーク）",
+    "title": "千葉・登渡神社の境内で本とコーヒーのイベント 文化財親しむ入り口に (みんなの経済新聞ネットワーク)",
     "region": "地域未確認",
     "type": "その他",
     "start_date": null,
@@ -1391,7 +1451,7 @@
     "location": null,
     "organizer": null,
     "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11bTdXdmlpendHV19zVDE2NXRiQ3BUYlU0VlZhVk9pM254OVljdlBKR2FheUdaZ3Z2SUtqclNKeHN6eGdNZ3oyTUdjdUg1UGw0a0pCcEhYaWJwajN0TWtWcE9LZkNTVmFCM0QzZVVhdklMNm0yS1ZrQ2Q1MGlOVzQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWVVR01yXzNWMmtDelZhQlVOVEpSaGZtS3ladkY4WmlKRjBwQ3J5S2F3THctSlRBOVppb2Y5dC1wd28ybkZOSnp6Nk5Xeno1UktDRU9hSWZNb0REUkRXNXk3RjhacUVVN2YwTkRWdWY4aGprVTdtRW8yZ09JRkhJMUNiamtBTHRsVTBmZzVn?oc=5",
     "status": "candidate"
   },
   {
@@ -1510,8 +1570,8 @@
     "published_at": "2026-11-25",
     "location": null,
     "organizer": null,
-    "source": "ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qTjQwc09WdHo5b3ltbXRoSGxBb21OY1dsUUo2ZGg1RmhXU2N0ZEV6eXpWQXZWLUFMMmd3MzFIVjNIN1JNS0pGYmZhVjV6Ylh0dVU1VnRJbUtjWGd2dWNXVjlrVndYemVIVXl0b3FJU3J1TEs0dEhyUURNSkg?oc=5",
+    "source": "時事ドットコム",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DckdiYXBvRzJCd3RKYUkzY3JXZVVPUnFOcGkzcjNXUTQtcjlWM2pMWUt0MEdLeW42aWRVcy1kWFBhbUFiQzVoYnA0M2NGUkQxcTM1UktEbUhPdEpCV3BsSWNVN1JvVGxITFl3?oc=5",
     "status": "candidate"
   },
   {
@@ -1875,6 +1935,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-26cec0e8e7ff2aa8e616f9f3",
+    "title": "第109回近江鉄道とジャパンコーヒーフェスティバル2026in鉄道と水のまち米原",
+    "region": "地域未確認",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-23",
+    "location": null,
+    "organizer": null,
+    "source": "ｄメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX3dBN1d4ZHNQTmNRbDdsYkhXN0tlMGk1Z2hLandtdU1tR0RfSWpUOWNRMGVYUHhsM2pINDR5QXpMbkhraGw1Mk5QaGVCa1I5YnBFNUpmWGpVWExJbzdNRktFUFlLektSYTNXV1pkTUpCRHF4bGlQcjNBc01BdTlZTdIBhgFBVV95cUxQRG52Yy1aMmxydmIzMVVrM3FDZXlVd0M4MkZvbDJCc1pOUHgxR1VVLWF5U1k1R3dZM000ZERQbW5tS2I2ZUx2a1VBLUtjclZYQ0ZzWXoyZW9aZ043cU1rRjJyQjF6dXJURjhnWnNjT19YX3diOXlEYTBrb2hvdWJ5WUpmR3p0UQ?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-f323338d1811e4b029bdfb23",
     "title": "米原でコーヒーフェス初開催へ 近江鉄道の車両がカフェに",
     "region": "地域未確認",
@@ -1950,6 +2025,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-8a24c1b60989affccad1e1a8",
+    "title": "習志野・谷津でコーヒーとドーナツの年末コラボイベント 限定メニューも",
+    "region": "地域未確認",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-23",
+    "location": null,
+    "organizer": null,
+    "source": "ｄメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sQW5GUHZFWkZSTEV6MmxCdm1uT1lkX1QzV0JROGVfcjNCNmJBU2JOUmFqeXJ3S3hyR2daQ2t2aThqMmNFTlVyQUJKRmZ6Z3E4ekhjeVA4UFdYeldxM25aaFIzaTlPZXltcUgtVHFtX0cyVEVCSzlQZzJ0ZUMyR3PSAYQBQVVfeXFMTlJlbDU2THMzQzF3NTdRVy1mX0dUbHM3dExXX2NyVFVoSmxrODQ3UjQ4NFozOEkzbnFjQXNzaV9TcHhMdmxUUThUdHB1MWlfWmVOT2ZSVDZuQ29sclZXWWx5a3cxcWRISE5lRVZZSmlHRi1LS3Izc0R2Y3lsaG80T01yY1Fm?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-8cb1b275d4cd8f59fe813bf5",
     "title": "船橋のフィロコフィア・長崎愛美さんがコーヒー抽出で日本一 松戸徹船橋市長に世界大会出場を報告",
     "region": "千葉",
@@ -1962,6 +2052,21 @@
     "organizer": null,
     "source": "Myfunaねっと",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LeHprZDIycEVxLXI2U1RFTXV6akUxT2Q1OWVxbjJaVGNfVWZReVl3N1VaSy1mWlA0a2tpRzN0YkZGXzFrUHVyc2NEYkNnWWYtWGlycTV3?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-8d07da9a867d0c633967de49",
+    "title": "近江鉄道とジャパンコーヒーフェスティバル2026",
+    "region": "地域未確認",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-15",
+    "location": null,
+    "organizer": null,
+    "source": "長浜経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wa2xUUl8tV2g2MWljb0RfMVg1dGgzblZyUzhKUHU2UjJGdUdWTkgxQlBEOUJacDVMY0VCZkpTU2R2V2NTNVQ2dkYtQVZ5b08xZHJ2T3NVOA?oc=5",
     "status": "candidate"
   },
   {
@@ -2092,7 +2197,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-20",
+    "published_at": "2026-12-23",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
