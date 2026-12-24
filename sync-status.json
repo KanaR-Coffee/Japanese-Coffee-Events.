@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "status": "success",
-  "attempted_at": "2026-12-24T08:37:17+09:00",
-  "last_success_at": "2026-12-24T08:37:17+09:00",
-  "last_full_success_at": "2026-12-24T08:37:17+09:00",
+  "attempted_at": "2026-12-25T08:19:36+09:00",
+  "last_success_at": "2026-12-25T08:19:36+09:00",
+  "last_full_success_at": "2026-12-25T08:19:36+09:00",
   "queries_attempted": 48,
   "queries_succeeded": 48,
   "successful_queries": [
@@ -57,7 +57,7 @@
     "沖縄"
   ],
   "failed_queries": {},
-  "event_count": 147,
+  "event_count": 150,
   "verified_count": 0,
-  "candidate_count": 147
+  "candidate_count": 150
 }

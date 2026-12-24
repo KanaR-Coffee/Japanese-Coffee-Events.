@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-6905e69709a9ba3854f20080",
-    "title": "UCCコーヒーアカデミー神戸校、12月24日にクリスマスイベントを開催！コーヒーのふるまいやラテアート体験、ブレンド作り、コーヒーペアリング、豆・雑貨のお得なセールなど無料コンテンツ含む7企画を実施！",
-    "region": "兵庫",
-    "type": "その他",
-    "start_date": "2026-12-24",
-    "end_date": "2026-12-24",
-    "date_quality": "inferred_year",
-    "published_at": "2026-12-07",
-    "location": null,
-    "organizer": null,
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5ZFU0d2pwNnpIeHoxdThIdXhLX2ZCUFpfd19KTlhEQ2VkbnlJNUJjQzdFdkJTUGREMWhrdnIzVGExUHRaRUJKOWVYUXNwZWY4ZmRZRGZrd0VvVHFFVXdUNGJHdE5mbmdvRHow?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-236825058767cebca7c2cae6",
     "title": "尼崎で12月25日にインドネシア産コーヒーの試飲イベント",
     "region": "地域未確認",
@@ -87,21 +72,6 @@
     "organizer": null,
     "source": "公明党",
     "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQOE0yb0cyYjg2OEFIVzFoVTVHM1pqNTFGV01iSnRDVF9UM09MSWJKRURNX0NSRWltV1gtS1YzSjN5Um12cFZ0MVFkZzhtYzJBelhfd2YySkxCX3R2MUY1bnhha0ZBaC1SQ3Btd2NhTk5lSkVfOHlFX25VRVQ1cXUyTlNocVZqNjdRdFpZS1F3NFZCN0syY0FvQ1lKT0hQMnJmcTFxQm5NWDRKMU8wdDJka24waC1oRHFyMldtSFhZQVJqSmdSUno0bmNVQUU2eS1BUXYwSlhCSzhvWHZwZ2luU0libmI5SFJlVUdDYW43Zl8xVXJnZEh4dEI3STA0ODJTUVl1T2tZNUVXdGYwcnFDaGFVNGF0blk1ekNKUEhPdGdjcEtpbW9hRHlmOHJWUTQtMEZCWEtkcFJweHdLSnZPMHZnSV9sRW1qd1c4RFo0bXdMUl9HSEVZa0VBNml0SmhhaGxDQW5EU2c?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-edebd742625e996390222f7e",
-    "title": "11/14（土）ワクドキ！COFFEE Festival 2026が加古川駅南広場で開催！10時～16時、コーヒー専門店10店舗が集結",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-09",
-    "location": null,
-    "organizer": null,
-    "source": "かこがわノート",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByaWJOTDI1UGZZX0YxSG1TaVdHZWlUYTBVbi1yODJvMFBoU01hUDRhT293VWVmVjlTa0JaYkhETDI3OXkxcjVBZFUtZlVlMjdPcXM0SFRHaUY5bXB3aUFWSUYzM1FPLWN1?oc=5",
     "status": "candidate"
   },
   {
@@ -282,6 +252,21 @@
     "organizer": null,
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UeEZnSVBYbC1DTWY4Z2tBMHliZW1TZGIwWmY5SXd3b25lcVF3V245R0hMdmQtYk82Z29yWGdmb2NJODBXVkpnbFlmSUJxUlAyc19ObGdHdVBiSTZ4RWROQklSZ09aN0JaNlFQbENDbmRiQkVKVVZUMzhheFZVNVk?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-a392fbb37c6f231874eb98fc",
+    "title": "“日本初のコーヒー栽培地” 沖縄県産を試飲「酸味なく甘くておいしかった」 恩納村・琉球村で焙煎体験も",
+    "region": "沖縄",
+    "type": "試飲会",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-24",
+    "location": null,
+    "organizer": null,
+    "source": "沖縄タイムス社",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vdFNTUUo1TmtyVFpVZktadFBsQ1pOelpteGFhRmJtNXY0QWw4aU1vbk5xb3I4VnZaXy1ObURVMlJHT0N3S2U2VzhaMTFZalFnOXJfMnJVZm5JZzNReWc?oc=5",
     "status": "candidate"
   },
   {
@@ -555,6 +540,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-f77624ace01fd3cfd3f9c6df",
+    "title": "【イベントレポート】3周年を迎えた「BASIC AND ACCENT虎ノ門店」。OK COFFEEとともにつくった「虎ノ門ブレンド」の試飲イベントを開催",
+    "region": "地域未確認",
+    "type": "試飲会",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-16",
+    "location": null,
+    "organizer": null,
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OLWxVSGhHcEh3WEJ3SWNCN0VoTHFOMGR4LUJ1UTBhaWZqSnZ6aEdyekp4YlF6RUwyNU15ZlFsVHNLS3VVem1tZGE0MnVlOGVZTHJld0R6b0M5LVdGb01LMWRZTmVkLXp3REhR?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-8d0036273bc07483431e3076",
     "title": "【イベントレポート】大沢たかおさんが珈琲を生ドリップ！「ちょっと贅沢な珈琲店(R)」20周年発表会で初のブレンド開発秘話を披露",
     "region": "地域未確認",
@@ -690,21 +690,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-45f9d4381cbae82089b5ee0f",
-    "title": "【大阪市淀川区】コーヒー巡りを楽しもう！2026年11月11日～2027年2月22日まで、『第2回 YODOGAWA COFFEE HOPPING』が開催されます！",
-    "region": "大阪",
-    "type": "その他",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-09",
-    "location": null,
-    "organizer": null,
-    "source": "地域ニュースサイト号外NET",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5na1FOM0NjUDJhQmhLaXlYWUlYcVJZRU1fM2NsNmlrR19XSmZRdl9pUEVYSkpNWEJaanFnaXZ0MHZscy16aFFHTHBFMy1uTHpTclFyZExfTk9BaWktVk8yM3duMTVtNjZNSEE1a3ZEZ3ZMQQ?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-5e6c2facaa8e9e73b5bf674d",
     "title": "【富士すばるランド】11/20「山梨県民の日」特別企画 入園料無料＆ワンデーパスポートを特別割引！『パンとコーヒーとスイーツのマルシェ2026』開催",
     "region": "山梨",
@@ -810,6 +795,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-732a924d9acd10dec39d231a",
+    "title": "【画像】キーコーヒー、高校生向けにコーヒーセミナー開催 ペーパードリップの実習で喫茶文化の魅力伝える 3/4",
+    "region": "地域未確認",
+    "type": "セミナー・体験",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-22",
+    "location": null,
+    "organizer": null,
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yeVBia1JVVlZiY1VuNzJUNmUxY2dXaVZXVmtXTkR0WjUwX19QSFpiNUJlamZyRUxXZGNHY3FUTElfM0wzbzNzWWxnbUZJcTNuRTRCdWdiWDdoQWhybnFLcUJJVTlVaEVDWlc3OHdiMDVNY09QaTdjUzVFMC0?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-36cab23a77870c8cb0af98d5",
     "title": "【神戸】無料ふるまいからラテアート体験まで！ UCCコーヒーアカデミーのクリスマスイベント",
     "region": "兵庫",
@@ -837,6 +837,36 @@
     "organizer": null,
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmR1V5VGNJb3RwanhlTFlwSTdtZkxqZGhPb3J4WUlBZUNCcG5pSWFXNzkydFVIWU9QUGNFYnVtQmdjRWhqOUNVamtqYWxIWGpvYUlLY0w1NEtwMXNIN2MwM2QxMHBtNmZhNVV5MnZtTWFVZEVfN25IcUlvbVZjSDA?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-1fb4202c6cfce86bce87066b",
+    "title": "【高石市】年の瀬は「コーヒー大忘年会」！12/27(日)高石駅前芝生広場で『COFFEE BLOCK PARTY vol.8』が開催されます",
+    "region": "地域未確認",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-19",
+    "location": null,
+    "organizer": null,
+    "source": "地域ニュースサイト号外NET",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SV3QtUjNpY1paOHUzQ1BRZ0lxbTFJZGJUNUpVT3RYb0d1VmFVZkJNU1Bndzk0X0RUZE5ZN1ZKSEhxbDIwa2c0aW9Bc2VLLUpUc1RXY19mcUZELUtEcS1XVzJkQXMwa1diZ1Y3Q18xUEU?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-f0104c1eb4246d28c809111a",
+    "title": "たくマルシェ 多久珈琲祭",
+    "region": "地域未確認",
+    "type": "マーケット",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-24",
+    "location": null,
+    "organizer": null,
+    "source": "EDITORS SAGA",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tUU1GWUM0bHRMZzc1aUQ3c0xMbEhJMm1CbW92UlRzaDR4SWdkRjFjcDY1ak94Z3A3MzZGWkswR1dzQVRRQjU2ZlBrQjhlT296dFExX2hOZUVXU0hD?oc=5",
     "status": "candidate"
   },
   {
@@ -1075,8 +1105,8 @@
     "published_at": "2026-11-24",
     "location": null,
     "organizer": null,
-    "source": "神戸新聞",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtYjdtZlpWRGxoLTNVVnUyVlZ6R1dnWGxqRktMOTYySXd3dDBHaDExeTVmdldFT3RSMHoteGJhbjFNOG0ySVl6YlhCdW9lRXZTOW5EbHRNSjlIXy1saGdyWER6dE9BbTBLTU1XTWNIc2Y?oc=5",
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55NUhrdE9JSHl1SUZsREV0VEtPMW44ckN4OVBnQkJ0VVNITkdPM3I5amkyZS13aVVnWnpkeDZZOVczTE9pZ2Vac1J4ZUpXNGhvR2hYTDE2dDVZb2lTMWRWMlJQVHpZVjZoVEMw?oc=5",
     "status": "candidate"
   },
   {
@@ -1182,21 +1212,6 @@
     "organizer": null,
     "source": "高松経済新聞",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zdWE5TUFwaC02N0FJdG1hSE5lSVhJbXo0VklNYkh5Tm56RGhhYmZDelpzc3E2Smg2OWdUcVQ0QV9xY3p5V3NfUVBvdnI0VERoMUVJNmVR?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-50429baa525a758c356e03c3",
-    "title": "バリスタ全国大会で優勝 三原特別支援学校の生徒が県教育長に報告 笑顔とアイコンタクトでコーヒーいれて技術を披露",
-    "region": "地域未確認",
-    "type": "競技会・展示会",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-09",
-    "location": null,
-    "organizer": null,
-    "source": "TBS NEWS DIG",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5Rk9EZGo4eVNlR0w4S0N6aXI3cWliSzRPaTllRjg3dHh4eUExbmJjOEhsbmkxdW5OcGxQZ2dRWWk4MDIwUXEwZHptNDZud0ZyeDVkNnExV1V6T1JNLVpiZ3RwRkxOaUE?oc=5",
     "status": "candidate"
   },
   {
@@ -1425,6 +1440,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-7028869c92e26c4490f55083",
+    "title": "千葉・ボタニカミュージアムでコーヒーフェス 花とのコラボ企画も (みんなの経済新聞ネットワーク)",
+    "region": "地域未確認",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-11-17",
+    "location": null,
+    "organizer": null,
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaHQtclZnOUJrck1EWVlqMUJRSlhLd0h4RHV0eWo2WFFqSW9qalQtUU1tV3pBWXNpUXQyclp5WmZSQklHdTVyR0U4eGcyLWlMN0RRSlo0aWpoT3habkRObUtDRHpkSzlhS2Y0by1rbmVrUWo3dnlMSTJ2d2h4VkI2SkZFczhWQlFEbENuZW9B?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-860449167c179fe73ad53e28",
     "title": "千葉・登渡神社の境内で本とコーヒーのイベント 文化財親しむ入り口に",
     "region": "地域未確認",
@@ -1436,7 +1466,7 @@
     "location": null,
     "organizer": null,
     "source": "ｄメニューニュース",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkFUaEFnSjFoMjZRTHVWMWFQS1JZN1A2N1QyeDV3bU1lV25MaXNXcE9HeUt2SmpZTXVkeHEybVBOYWZmdDBzME1xd1c2cllOZ3o2QllpMkQ5VEk0V1czeUhMNERvUHAtR08zekdHVlVHN3VjODZTd0ViSHFGLTdOS1BUUmFvYS1BeVYxSkJIYUE0SlV2U3BkVktSVjBmTVVvbGNBQkdTYmxJQWpPYlJmZGpXUzhPRmUzSWJYX3c2ZmtPRTl0bFhtUWFYZ3N6eDjSAX9BVV95cUxOVmgybEdocjJMRExIZ19VcS1CUkNtLTYySjhsaE1xZWxYMmVRR2JGSHgtSEw5SEJlWklxY3REdXNoazQ0WmZsZ1lLejBXRUU0WmRSZTU5bU1aMHdFUXdIU2RIeGgwaW4yVXBibDVPN0VJckZoWm5HTFN3ZnZFTHFV?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WaDJsR2hyMkxETEhnX1VxLUJSQ20tNjJKOGxoTXFlbFgyZVFHYkZIeC1ITDlIQmVaSXFjdER1c2hrNDRaZmxnWUt6MFdFRTRaZFJlNTltTVowd0VRd0hTZEh4aDBpbjJVcGJsNU83RUlyRmhabkdMU3dmdkVMcVXSAX9BVV95cUxOVmgybEdocjJMRExIZ19VcS1CUkNtLTYySjhsaE1xZWxYMmVRR2JGSHgtSEw5SEJlWklxY3REdXNoazQ0WmZsZ1lLejBXRUU0WmRSZTU5bU1aMHdFUXdIU2RIeGgwaW4yVXBibDVPN0VJckZoWm5HTFN3ZnZFTHFV?oc=5",
     "status": "candidate"
   },
   {
@@ -1690,8 +1720,8 @@
     "published_at": "2026-12-13",
     "location": null,
     "organizer": null,
-    "source": "locipo.jp",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OWFZwalB2akplTkJ0MmlCNXBqeEptWmZrQlRMN0F6MFhZUEctRzhxbHVWUi00ZlRXQ0N6NTVMcXhhNEw5cVFQWXlpQXBzT3R4bm96UmUzTUZKbG9UVVBWek50QnlOeXhWRkNFcllGOA?oc=5",
+    "source": "Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVjRTd0lwRF82OUpKbnFFdzhPQW9pbEhBSmdSYUt6bVRuVVJhOTVwUGZwN0pNbnQ1bjFQY2E2cEJUNHdfWnNPYjdOd1RRdTdWa2drb0hXOUhMN2FWYmNV?oc=5",
     "status": "candidate"
   },
   {
@@ -1852,7 +1882,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-20",
+    "published_at": "2026-12-24",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
@@ -2187,6 +2217,21 @@
     "organizer": null,
     "source": "高松経済新聞",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOGFwdk1JYVRlTUs1V3ZZSjhob19JQ1RxZ2xxTThxM1Noejd2SHV3X1JURHlZQUJkdkJDUnRPUkRGM0pqT1dTUTF0QzZOOW82VVBMZ1h4T0Y?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-c0f4dd6780d541a1571ae4a8",
+    "title": "高知珈琲フェスティバルで高知をコーヒーで盛り上げる２日間にします！",
+    "region": "地域未確認",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-25",
+    "location": null,
+    "organizer": null,
+    "source": "CAMPFIRE (キャンプファイヤー)",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMFlQdlRfeXBIcmlvU2xheVdmbnM5QWdhN0lJNzlhODhONlVhd3JxM2V2OFlKU2w5Tm00Y3RiRVNYaXZvYjI0MkdsWjhrWDFPNkE3SjJZaVJIYk9RWHRma2JlMm5zakVCSHdvbl8xT1BfMWIyaC1ZQnN4QlBXbXhYNWZieTczVm8?oc=5",
     "status": "candidate"
   },
   {
