@@ -15,21 +15,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-2268017d4825adc1776886b7",
-    "title": "\"宇宙に一番近いコーヒーフェス\"、南牧村に県内外20店が集結 野辺山の観測所で11月14・15日",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-11",
-    "location": null,
-    "organizer": null,
-    "source": "信濃毎日新聞デジタル",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mR1NlbFNrRFZsOXY0cDd3MVZFLXhMYWhIRGVlWW5mTnluMC05MlFqbUlSOTBLX0NDbTQ3cUl2OFNwRW00UWlXYjdPZmFZbVhjNkZaLXhyYnRkbG1JNlZ4M0E4ZUw4QkJPYl9LMUtzd2Q?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-472ac39e252b39bd72d503bf",
     "title": "#地域イベント #お餅つき大会 #コーヒーとイロイロマルシェ #オーシャンアート : ブログ : 枝川 まい",
     "region": "地域未確認",
@@ -356,7 +341,7 @@
     "location": null,
     "organizer": null,
     "source": "南日本新聞",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QSEJEZjlxbVdnNlpXNnlLQ2Y3QkJ0V1FJN0xEQUdsZl8zbVRYaVlGRG04OGdHWDIzSTNNRGQzaW9fTXhGbzNpMlZhWjJRYVV1YmxRNFdrZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uaExoOTh6UU91a3p0YWlkeE1KRzRDemJGT09tVUdwOHpmRGtvMEUtWmtLXzNPS1Z0eHMwLWtEdHFaQXpnaUs0U1BWTXVmMWl1bHdZZkpR?oc=5",
     "status": "candidate"
   },
   {
@@ -477,6 +462,21 @@
     "organizer": null,
     "source": "FUDGE.jp",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80V2VRb3ZHZDhLNWdMc0VfNzZra1lobnowNnlsMUNSOFFmNUdGenk0b0F6Z29sUnNBS2Iwblk5ZWNnd0Z4UmF3OUYwUGJkeHp4bEE1Ng?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-832a5d0fbf46941cec33966b",
+    "title": "【きょうから】コメダ珈琲店で「あんこ尽くし」の新フェア 「おぐらノワール」が3年ぶりの復活",
+    "region": "地域未確認",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-03",
+    "location": null,
+    "organizer": null,
+    "source": "オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kNGRiVWVWVUVaMENydzlBbm8xTTZ4eHNXakhXMlQ2RzU2MUdVUWZnX0JEOFVTYkxyRTg1eTZPaXhyeWxsSkZ0dkVaWldMampOb3p2R3dB?oc=5",
     "status": "candidate"
   },
   {
@@ -735,21 +735,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-ae9819f61367f98ad1bddf43",
-    "title": "【画像】アジア最大級のスペシャルティコーヒーイベント「SCAJ2026」に10万人超 4日間で過去最多の来場者 2/2",
-    "region": "地域未確認",
-    "type": "競技会・展示会",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-11",
-    "location": null,
-    "organizer": null,
-    "source": "ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iNmRMVzBfYjQ5SGhzLXlIclhfV0pKY29JaXFZVjJCYjFuRkxxSmxwdjd5VDA5Q1ZtSjNaQVU5SHNHQThYcXloTFVyeDZXWUZOT3hBcWZ5T0xVVl9ZdUJqNFFRcnM3bnAwX2owTXRUYmstVmwzYXBkQ3VuTTQ?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-988fe306dca7ea1a74ac3966",
     "title": "【画像】キーコーヒー、高校生向けにコーヒーセミナー開催 ペーパードリップの実習で喫茶文化の魅力伝える 1/4",
     "region": "地域未確認",
@@ -900,36 +885,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-f0d36cce0839fec2609bf6ed",
-    "title": "アジア最大級のスペシャルティコーヒーイベント「SCAJ2026」に10万人超 4日間で過去最多の来場者",
-    "region": "地域未確認",
-    "type": "競技会・展示会",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-11",
-    "location": null,
-    "organizer": null,
-    "source": "食品新聞 WEB版",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0pFbkpaQVI3ejFoZ2ZBRVRxNDU4NjVxYldnbGpJUXNXMWtodF9rNWlpZG84dlFFQkhpd0UtOXVTekpyZEFDdU80Vkhva3NuTzE1bXVHcjR3bWFlZ01PRS1CWjhkd3doMGN3TUpwTUN1Zl9wMVNxdUhENXY1QnVXZ21oaENPNVQ4WVoyb0lUTTNDLWZ2QjlLdU9YVTBwdw?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-f1f33206a5429c0c601494ae",
-    "title": "カプセル式コーヒー＆ティーマシン 「KEURIG」体験会 | イベント | 二子玉川 蔦屋家電",
-    "region": "地域未確認",
-    "type": "セミナー・体験",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-11",
-    "location": null,
-    "organizer": null,
-    "source": "蔦屋書店ポータル",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZYXMtSGliWXBPLVFLbkIwYTNrU19hY3hGWnJsR3dPblRqM2RTMEtJZTB6VVh3eXBRbnNGWG9mNDI4UUVCNW5RUExrUndja0RGeEtlamREb185d1M0Y3MtWTNtMDhmUVZERks2NDFuRGZJNHdrV1l1RElR?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-a6966f19c93f1c04f838742e",
     "title": "キーコーヒー、高校生向けにコーヒーセミナー開催 ペーパードリップの実習で喫茶文化の魅力伝える",
     "region": "地域未確認",
@@ -942,6 +897,21 @@
     "organizer": null,
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTVHbkVhem5tZkNRb2hGd2l3TlozSGRNYlRTcWxIbFVEUFN6TjVxNlo1eWpKcjF2V3dKaE9zWVNwUGRXR1dCdVNrQ01WVERiTEg0dTJJWkVGY3FFVE9yREpGVGVadzA0QWM1WmdtMEZ4TmRvOGkxZ1hTellhUG9qbGszcnFlc2RMR3Z2am13?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-28040fee84f87fc6f0b9d020",
+    "title": "コメダ珈琲店、北海道出店10周年記念フェア開催 まろやかな「とうもろこしシェーク」＆ボリューム満点「秋鮭バーガー」登場",
+    "region": "北海道",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-14",
+    "location": null,
+    "organizer": null,
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xYjUxV3dOM3c2TXhaU0tnTmhuT1dQeHUxbWh5cXoteTRfbVJzaUZTS1JNTEZIRm9uSjFKNHJkU2xFMUE3NFpsdXdQMlVpOGhUdlRiU3NzaXF2R2owcXlXZXp3WU5yWXp6Vm1FUi1LZnI?oc=5",
     "status": "candidate"
   },
   {
@@ -997,7 +967,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-25",
+    "published_at": "2026-12-27",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
@@ -1107,6 +1077,21 @@
     "organizer": null,
     "source": "UCC上島珈琲",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RS2RONlNzSHg4LVN2ejlTOEJYdWhETlRqSmpqUld0aTM2VzcwdHl0T3dSU3AzcUp3LUtIT2d3UXdsMlFBa2tXNmd6SzFzZmxQODNQMDlIcEFCUmdQc0lXNzQ2YmY?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-7cb1d0f6f24e2debd1bde94a",
+    "title": "コーヒーを手にフェスをPRする、近江鉄道公式キャラクター「駅長がちゃこん」と、JR東海、JR西日本の米原駅の駅長",
+    "region": "地域未確認",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-04",
+    "location": null,
+    "organizer": null,
+    "source": "イザ！",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRMb3RKN1NZTVBjWU1KbDFiYUFPMkw1Uk1DSm5TOVQyUEQ3eUdERnFGOWo4MjNYT0hvQmVsejdBUjl0U3RZTzB3elZ6dkcwT1BwZVVuaFdWVWJvVkJUX3YyS0szazNkQnFjaG1HT3ptZkxkc1FkYXAwcmQ0T3Mzc1pKSVNacENRNDNDenotSkpKYW1TMlRnM1VVaEdWcGFT?oc=5",
     "status": "candidate"
   },
   {
@@ -1545,6 +1530,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-dbd22d583150e5d0da490a2f",
+    "title": "文学をプレイリストで編むアプリ『コトアム』と小学館の文芸誌『GOAT』コラボ第2弾『第二回ゴートアム短歌賞 Supported by 小川珈琲』開催 短歌賞選者は俵万智さん&角田光代さん！ | 株式会社東京ドームのプレスリリース",
+    "region": "東京",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-02",
+    "location": null,
+    "organizer": null,
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mUFZnQWVUS2NIbk9UM3NhTjFTZEExMWlCdjFIVVNqbFlRUGVCTXkzbVZ4ckUwekI4SzBoS2I0ZnJzZzM0ZjNBTnNYOUtlVm9UOHZrXy1SZ2RiY3ZieFJkNkg2ODhNLTNvZVVr?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-81856087dbb87cd80eb0b88e",
     "title": "日本各地11の町から、11人の焙煎士のコーヒーが浅草に集結。「JAPAN Local COFFEE ROASTERS」をENGAWA ASAKUSAにて開催",
     "region": "東京",
@@ -1572,21 +1572,6 @@
     "organizer": null,
     "source": "LIVERARY",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OalVQRTFtTlJBdDc3QVE5aHhKOVJjelcyeDBkWUZXeTNmNk9iT1A1OThaU1Y0SWFIc1NPZXBkLU9FYlp4VzBxX0pERVRQZWRjdVE?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-2b8827892f8edc1091cef089",
-    "title": "本町公園で「和歌山珈琲市場」 初の3日間開催、県内外の200店が参加",
-    "region": "地域未確認",
-    "type": "その他",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-11",
-    "location": null,
-    "organizer": null,
-    "source": "和歌山経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MY1ppaDZ3TFFKQWN6Z096NkJtLVlyYnRfTGFqbjdBcURYdHZlTGNzTGotWTlnS2s1NUE5andJR0tWMW1faEVwZThEMkRFOGZEdy1rcg?oc=5",
     "status": "candidate"
   },
   {
@@ -1677,6 +1662,21 @@
     "organizer": null,
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11cE9IY3Q0RzhSeUVmN0tEVEhscG5MWTA5UFFraFVGSV9MUDFlU093bFV4ODdWSjlPbnhJNi16UFpTRkNqYzlGSWZtMmtQY1daREhRaXpDaGhWanNlMnpyS014SUotZVdaOGNKUm1wMVRjdjBvSS1fSEZDUUhnU0k?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-4252be566392e11ca4bfed2a",
+    "title": "津田沼ブラウンサウンドコーヒー、スプラウトとクリスマスマーケット",
+    "region": "地域未確認",
+    "type": "マーケット",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-11-25",
+    "location": null,
+    "organizer": null,
+    "source": "習志野経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LLTdkc010UEFqM1BlVkw2a0FaNFdQazFxRGkxazYwSk1XeDc5Q19UanhweVg5Qkc0M2w1bnJXcTVlUUlOZEthaGlianVlRzVmVkZscHhMYm4?oc=5",
     "status": "candidate"
   },
   {
@@ -2055,6 +2055,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-df3cdb5741a0caa61dd07ad6",
+    "title": "金沢・香林坊のカフェ【La RINA】で月替わり個展を開催。画家・大塚光子氏『-Food Scape-』（2026年12月24日～）、画家・青木遼氏『-現れる世界-』（2027年1月22日～）",
+    "region": "石川",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-25",
+    "location": null,
+    "organizer": null,
+    "source": "アットエス",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qWThBbHdYcWEtNXo4RkM1cDRLWC11Y2xRUTc2SmlTd1RoN2NpXzdDMGtwWHBlVVhVcHJ6X1oyOHB6M29GTW5saklEei1tS1lTU0FwU2VrVFpiay10X0w4cG9LNFpGdw?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-f5db9cc3795e06237df0aaf9",
     "title": "長崎コーヒーフェスティバルが今年も開催！諏訪神社の境内で国内外の名店を飲み比べ（Kae） - エキスパート",
     "region": "地域未確認",
@@ -2082,6 +2097,21 @@
     "organizer": null,
     "source": "NCC長崎文化放送",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqTzNqSFByT2hhNlJxajNZVHFXYlg5QjRIZUhydUFobTVyWmpldFI2UXp3dkJpdHI3NktFY3JfdU1BR1hEVXgwMV84QXdzellXSkoyN0xFX2FjMWU1bVdDSUxQQjFwdTJz?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-f4dd7b3e3d7f704556dd39c6",
+    "title": "障害者が関わったコーヒーの販売や自閉症の人のアート作品 JOMOスクエア（群馬・前橋市）で社会参加促すインクルーシブマルシェ",
+    "region": "群馬",
+    "type": "マーケット",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-27",
+    "location": null,
+    "organizer": null,
+    "source": "上毛新聞電子版",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCcXhwSS1ud09hRnVTb1hhbDhpcHB6YTdETUdDMjVESzNFS2xfbHplZ1EydGc0Y3pnQy1BWllrcjRlVjZBWjdWdkpkYkdDdXBUOVN2bUpJcHNQQQ?oc=5",
     "status": "candidate"
   },
   {
