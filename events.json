@@ -75,6 +75,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-f88170640c67f734925ad9ea",
+    "title": "12/27の19時まで！無料で楽しめる！六本松 蔦屋書店「ネスカフェ ドルチェ グスト ネオ」体験コーナー（福岡市中央区）【イベント】",
+    "region": "福岡",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-27",
+    "location": null,
+    "organizer": null,
+    "source": "KBC九州朝日放送",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zVHRzY3JlRk5aTGNmUHRDS1lzQnpIT3RNbmF6b0JwX05RdlRYbmdKOFpla1pfeXFTQ2VOeGxXSzlSN2I5MXpsbXJSMkJ5dw?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-677b6c92743274817ee01e6b",
     "title": "12/4(金)発売 全自動コーヒーマシン 「JURA E8」体験イベント | 蔦屋家電＋ 二子玉川家電",
     "region": "地域未確認",
@@ -341,7 +356,7 @@
     "location": null,
     "organizer": null,
     "source": "南日本新聞",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uaExoOTh6UU91a3p0YWlkeE1KRzRDemJGT09tVUdwOHpmRGtvMEUtWmtLXzNPS1Z0eHMwLWtEdHFaQXpnaUs0U1BWTXVmMWl1bHdZZkpR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QSEJEZjlxbVdnNlpXNnlLQ2Y3QkJ0V1FJN0xEQUdsZl8zbVRYaVlGRG04OGdHWDIzSTNNRGQzaW9fTXhGbzNpMlZhWjJRYVV1YmxRNFdrZw?oc=5",
     "status": "candidate"
   },
   {
@@ -955,8 +970,8 @@
     "published_at": "2026-12-08",
     "location": null,
     "organizer": null,
-    "source": "週刊大阪日日新聞",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85NldxNTZEaGtNSG52bjNhZVM0NlFDWktsWlM2YWQ0SlpuRzZ0WG56bENDMTR4QTQzbDRUWVFVcGFrUnlSSUp3angxdnNaQzVrRkUxdXR1MWU?oc=5",
+    "source": "47NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SeWlabk9xUXJnUGtaZ2JyWkx6VDJfa1RkeEhIZFVNby1YeTExODhoV2RIOE1Qd1ZGTGVfa2U5UWpnQ0tRYWtwZFByZw?oc=5",
     "status": "candidate"
   },
   {
@@ -987,6 +1002,21 @@
     "organizer": null,
     "source": "レッツエンジョイ東京",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05OHg4bW5JZWVYWEs5akNsWTM2blFjemFNc2doeERiRmI4SVYxSjJucmhYSG1VVllyLWtEcG0xN3F3UTdIb3lZbF9fdjU0aG15OHc?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-a570887436cc44d99559b7b6",
+    "title": "コーヒーの祭典「SCAJ2026」でUCCの水素焙煎スペシャリティコーヒーを延べ4,500名超に提供！",
+    "region": "地域未確認",
+    "type": "フェスティバル",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-07",
+    "location": null,
+    "organizer": null,
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTRWxYaHRKMFI3QktNRXQzOEJnY3FlOUJmT3hzbFZIeVdEcFZxVER1elZFZjdTSVAxNVhrNzJSdUFtRE40UVlRVzgwNnN5elp0cnAwNnFycHlJaGtvN29MSEF6NHkwaWlYZnFR?oc=5",
     "status": "candidate"
   },
   {
@@ -1122,6 +1152,21 @@
     "organizer": null,
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42dzhFRTBhZFVQZEdITTNBT1Z6ejRNZ0dzWXVpQnE2WFprQlJlUDYzOWpjUzEtRWJqakU3aUVBajROdWx2S2JfM09yXzZueGE0MGRPdkZfREptdUVTc3ZsXzZ3Qlo4aElsd256NG1VZHc5a0RCTmpuN1V3?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-e514c1bf0ce6e33286a7350d",
+    "title": "バリスタ体験でラテ作り、ポストカード制作も スタバ従業員が子ども食堂の子らにワークショップ、佐賀市で開催",
+    "region": "佐賀",
+    "type": "セミナー・体験",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-27",
+    "location": null,
+    "organizer": null,
+    "source": "佐賀新聞",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RbEw4RFdkOU5lb0RlakJEV1c0ZWt6UGxyc0g1djNEMEwzWHJWaUhpX0RjaDFjanN3dkx6TUFtRmhBWHR5eDZBWnRQb25kTHZHR2l1N053?oc=5",
     "status": "candidate"
   },
   {
@@ -1545,6 +1590,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-c1e0fe857909a17ec7f19fbb",
+    "title": "新田さん家族４連覇 コーヒー抽出技術全国大会",
+    "region": "地域未確認",
+    "type": "競技会・展示会",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-28",
+    "location": null,
+    "organizer": null,
+    "source": "中日新聞Web",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnT1c3cFQ2SHoyYjRfZXJXZVVNTy1rSDhDTTQzWUtkWm5yd1hpSkpUSmxSQTNDNFlPSEZfdnNlZEcwMng1SzhCU0pIQU90eGNUclNla3NzMkpqY2s?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-81856087dbb87cd80eb0b88e",
     "title": "日本各地11の町から、11人の焙煎士のコーヒーが浅草に集結。「JAPAN Local COFFEE ROASTERS」をENGAWA ASAKUSAにて開催",
     "region": "東京",
@@ -1602,6 +1662,21 @@
     "organizer": null,
     "source": "PR TIMES",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00LVRVTGdLYkxfWkIxVndmM3lOVzBkRnBfNU10dWZYaWp4LWNUVm5MMG9KVjQtWG1ienlzWUgySW9SS05abVRodEU0M3h1dVA4T3k2WTQ3Q3VGWlVnZmxfVkhQOURCUWZZcXJB?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-edc7c4b47fa690356e86792a",
+    "title": "榴岡公園が青空スターバックスに！宮城県限定のコーヒーイベント",
+    "region": "宮城",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-27",
+    "location": null,
+    "organizer": null,
+    "source": "ウォーカープラス",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Yd05kM21zeUlNdTVSbG5JbmthZkFyb0NqQ1lwV2lMQWRqb25HQ3VJdUVjMHdRZkhCcFZhcUxFLWc2RFczMG8xMGlWWTdVMVBzZ0U2eA?oc=5",
     "status": "candidate"
   },
   {
@@ -1931,7 +2006,7 @@
     "location": null,
     "organizer": null,
     "source": "株式会社モーターマガジン社",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XOFJaLXNYaW5mMEc3WV80WDNjVDl4M2lJSnA5a3NRRDI0TVAzWEJFMGR1Mi1naEpnLTlua0p1WVFXaVlQU2l5TDJmU1FYbzFHZTQ0MWZqNHhlc21YVk81N0dpeldURUlQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEZyRndqaV9rd0ZtRXVCRjZyVzJvRkl6MUdYWnNlNWFJTXl0Y3c2eU1TVDVmUGRqRUItTFlxUnNHWUxrNGhhcGR0WVFaY0VoWl9ZMm1VVk9KeFJPNEotQ092WVd0ZXZIVFRDVGc1eDg0c3BBQzBYYWd2eDQ5dU5GcFJHTThCWm8zNm42M0FPa0JkaUt3b2w1MjFxUWVUTno0WUE?oc=5",
     "status": "candidate"
   },
   {
