@@ -15,6 +15,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-cb9c6200f3cd3c0f24b0834f",
+    "title": "【岡山市南区】うのまち珈琲店 岡山南店で保護犬・保護猫の里親募集写真展が開催されるみたい。2026年12月30日〜2027年1月31日",
+    "region": "岡山",
+    "type": "その他",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-31",
+    "date_quality": "reported",
+    "published_at": "2026-12-28",
+    "location": null,
+    "organizer": null,
+    "source": "岡山おにさんぽ",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5obk5xWnowQTB2M3VlTlRaVG1PUG5mVlZrcXROUkZBeGlLZHV6aGhTdklkSkhlMGZZTnExc190QTl6U2FYWldWSjZB?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-472ac39e252b39bd72d503bf",
     "title": "#地域イベント #お餅つき大会 #コーヒーとイロイロマルシェ #オーシャンアート : ブログ : 枝川 まい",
     "region": "地域未確認",
@@ -195,36 +210,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-a5a217994561c02de8ae6d27",
-    "title": "KAGAWA COFFEE MARKET サンポート高松で初開催 14日と15日 高松市",
-    "region": "香川",
-    "type": "マーケット",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "KSBニュース",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1McVp4d1F2M0VKaEIzZUJpczFaUFNKMWxyMUt4R0I1aWxlVlJUV0U2NGFRTUdxcjVHczdCNDdhRENjY25naHhya1QzM1hoT01R?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-7b3623d41d350f3075f1f980",
-    "title": "KAGAWA COFFEE MARKET サンポート高松で初開催 14日と15日 高松市（KSB瀬戸内海放送）",
-    "region": "香川",
-    "type": "マーケット",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UeEZnSVBYbC1DTWY4Z2tBMHliZW1TZGIwWmY5SXd3b25lcVF3V245R0hMdmQtYk82Z29yWGdmb2NJODBXVkpnbFlmSUJxUlAyc19ObGdHdVBiSTZ4RWROQklSZ09aN0JaNlFQbENDbmRiQkVKVVZUMzhheFZVNVk?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-a392fbb37c6f231874eb98fc",
     "title": "“日本初のコーヒー栽培地” 沖縄県産を試飲「酸味なく甘くておいしかった」 恩納村・琉球村で焙煎体験も",
     "region": "沖縄",
@@ -315,36 +300,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-a2372a9353fe29495296b6e1",
-    "title": "「大学をもっと楽しい場所に」学生コーヒーサークル『Moguccio』が学内試飲会開催とジャパンコーヒーフェスティバルに初出店!",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "滋賀県立大学",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80MGVnOWxpQ0lyRHFlYjZWdzZuTWNwQUg4cl9ILUwwQktpX3JqSjJvR3VhOVB4b0VBX1I0OW9Nb0N2NVhvY3FPbzBBa2VqdTFWTmNVWmM3M1N4eVdxMXJiOQ?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-b168e611cd5d959e92a3b444",
-    "title": "「白と黒」で楽しむ、澤井珈琲のブラックフライデー。11月に楽天市場・Yahoo!ショッピング・Amazonなどで開催",
-    "region": "地域未確認",
-    "type": "その他",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sZnN0NU5iaHhrMFQ3VFZzVXEwZDU5bENLYm9QOEZlWl9oWV9FWkc1R09JdTFHbDhCY2hCZmRUbm54NmFwYWNWZ0pmTjllUl81eU8ySTNyZXFjdU9KX01JOVBOZFpJMGdocG1F?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-ef122d8383cadf1f0c74b4ca",
     "title": "「薩摩焼フェスタ」今年のテーマはコーヒー スタバ店員講座に「500円ガチャ」――26窯元が３万点を展示販売 12月２～６日、鹿児島市",
     "region": "鹿児島",
@@ -356,7 +311,7 @@
     "location": null,
     "organizer": null,
     "source": "南日本新聞",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QSEJEZjlxbVdnNlpXNnlLQ2Y3QkJ0V1FJN0xEQUdsZl8zbVRYaVlGRG04OGdHWDIzSTNNRGQzaW9fTXhGbzNpMlZhWjJRYVV1YmxRNFdrZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uaExoOTh6UU91a3p0YWlkeE1KRzRDemJGT09tVUdwOHpmRGtvMEUtWmtLXzNPS1Z0eHMwLWtEdHFaQXpnaUs0U1BWTXVmMWl1bHdZZkpR?oc=5",
     "status": "candidate"
   },
   {
@@ -600,21 +555,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-7ea7b94bbd0adbfbd29aa5eb",
-    "title": "【フェア】Kathmans Gold（カトマンズゴールド） 一杯のコーヒーに、ネパールの物語を | 代官山T-SITE",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "蔦屋書店ポータル",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQbUpwQzcydEY3WUpIaHgtc3N4bUxjNVl0b0lEMnRaNHVhMlpjNElWR1IwQ1pUaWhSaTJyUm5HMURxVjBLZWJYbEpaRHNUeGZXc3YwcjJCYU9XSGQyM25VSzBDWEV3dHR1dTFYcDA3UEtpSzZXRTc5ZQ?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-3519298b3f67eac92c8cf497",
     "title": "【ブランド誕生20周年】大沢たかおさんの特別ナレーションとともに珈琲を愉しむ体験型イベント『AGF(R) 珈琲を、こころに。ちょっと贅沢な珈琲店の世界Navigated by TAKAO OSAWA』開催",
     "region": "地域未確認",
@@ -735,21 +675,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-311d880bbb89c10b327d89d6",
-    "title": "【画像】【埼玉/犬のイベント】生花に彩られたランウェイで愛犬が主役に！「YAMAYO WINTER GARDEN 2026」（ヤマヨカフェ）12/4〜5 5/5 - ライブドアニュース",
-    "region": "地域未確認",
-    "type": "その他",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DUF9XWVJJM0YtZVB0a2ZudmJCdHF2OFlyeXcwNDJuZzBPRzFsMkhqNlJaRzdzdndpaUF2c2ZyYXhON3JDMXpzYVBMd0xmcnd0d0NyWkhVdmpxd01LQVc4ZEFCb09Md2RrNzJsVHV4d2VCMjFaVFFKMWtrakE?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-988fe306dca7ea1a74ac3966",
     "title": "【画像】キーコーヒー、高校生向けにコーヒーセミナー開催 ペーパードリップの実習で喫茶文化の魅力伝える 1/4",
     "region": "地域未確認",
@@ -790,8 +715,8 @@
     "published_at": "2026-12-18",
     "location": null,
     "organizer": null,
-    "source": "ｄメニューニュース",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxbGdRckZReWFOdl9LMGZ5am96c056dHNSRUZfS0FvQjlTSHZ0a2xrdlFmRWhFNmpJclhydUlKNEpRVHpUaHlOaDhWaGVkU2E2NkROQTRHTmdNc0RGSTI5V0ZaV2hMUFZhdWJuZUZ1S1JRakF0VmNuYkp0WlnSAYIBQVVfeXFMUGpROXU0QjVBTVZGZnhYRkRCSzZZaE5sX2xaekhUblBxVUxySEhMWW1HU05FWHE4WTBNVUNxSHBmM3YzTE1GTHp6amE0Wm14VjZzazd1X1pBX0NFZzlQMFFHR2c4cTN5TmRpUVpYamV5RjhvQnFaV2lCYk50d2NaazNyUQ?oc=5",
+    "source": "モデルプレス",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHR0lPTExXMnFDSEg5akJDVk5nNlFrdjRsTkpwU3ZBbWx6UWVwbDhiU2ZJOFVzZGhwRm4zOWZvQTJUWkM3RjY3NElXbXk?oc=5",
     "status": "candidate"
   },
   {
@@ -911,7 +836,7 @@
     "location": null,
     "organizer": null,
     "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTVHbkVhem5tZkNRb2hGd2l3TlozSGRNYlRTcWxIbFVEUFN6TjVxNlo1eWpKcjF2V3dKaE9zWVNwUGRXR1dCdVNrQ01WVERiTEg0dTJJWkVGY3FFVE9yREpGVGVadzA0QWM1WmdtMEZ4TmRvOGkxZ1hTellhUG9qbGszcnFlc2RMR3Z2am13?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzRLOHd2V2FkRFVzeWV6V20zdVI5V2hqWU5acjl6aVdPTGpWQXcwUjd0WFdtMk4zbWhHSzFoNmU4aFhmczlHRi04NUZCYmtMb0JtaVFoLVdQajFlamV2SVNwb040aGFNZ2tHNDhqbkxRSFllaWdDakJkY0lGZGo2LXcyTTZZWVQzVzdxb1hR?oc=5",
     "status": "candidate"
   },
   {
@@ -1230,21 +1155,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-a2afdbf274828a152b3fd046",
-    "title": "リラックマとコラボ！ 岡山市のブックカフェで県内初開催 コラボスイーツや限定グッズも（KSB瀬戸内海放送）",
-    "region": "岡山",
-    "type": "その他",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96cXJMVmZfbWNkQjNWWFlMRGcwWGtBbjJfRU9lSTltaHVNb1VINTZYXzRHZVNxZGFrTE9zbm9mWGV4OGNLQkhmenJIdlZhZzJYbXpYcE1fODQtek5Ma3piV3NRSEt4U3RQMHZUdG1ZSVZoTEdSZVV1WnNXTml0czA?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-60cd3f432486c37611f7a4e4",
     "title": "世界最高峰のゲイシャを味わう「BoPエスメラルダまつり」11月28日・29日開催！ | 株式会社 サザコーヒーのプレスリリース",
     "region": "地域未確認",
@@ -1272,21 +1182,6 @@
     "organizer": null,
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGWnNTcko1Mm1aVlNyWkE3VXNPZW9vZnlIenJZRnp6TW5PTWVteXcxdVBjekh0akdROXZqWXVuZFhHZkNhSzBHcW9RSC1PdUFRUk1SeE9Tb0c1MTRkUmMybFFBUzFvNmx6YTlrbnBnVFVrcUluS2FFZDVhdTlvVTQ?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-41abf39bb8526283c96996bc",
-    "title": "京都市左京区で「コーヒーとチョコの祭典」開催へ 11月21、22日に71店舗集結",
-    "region": "京都",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "京都新聞デジタル",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNTThaWVFMYl9mb2N2MFU5ZDAzWEtOMEFSc0dRQ2FJVDZQSmU2RHkyRFprUGpVNjRzLVNHWHFEV0ZGWnByX3ZkbDJDVktHeXBKT3E3WTkwMFQ?oc=5",
     "status": "candidate"
   },
   {
@@ -1605,21 +1500,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-81856087dbb87cd80eb0b88e",
-    "title": "日本各地11の町から、11人の焙煎士のコーヒーが浅草に集結。「JAPAN Local COFFEE ROASTERS」をENGAWA ASAKUSAにて開催",
-    "region": "東京",
-    "type": "その他",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1leFRiUEhlT0FpYUpWV3NMMHFnRm9zRDZoTlNpYW44Q2RzaWdfMERFOW1nQnYxQ0VaZ2h0N1JfMkNwQi1vcEYza0tONi1xd2JzS3RRZkdUV0p3VVBRV24yRDNHMGtvd1ZBR3M4?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-feea8dfa30f6abf307ce61d7",
     "title": "最後の手段、光岡幸一ら気鋭の国内作家6組によるグループ展「春と云々」が豊田市美術館にて開催。Barrackによるコーヒー提供や、学芸員によるトークイベントも。",
     "region": "地域未確認",
@@ -1647,21 +1527,6 @@
     "organizer": null,
     "source": "LIVERARY",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sU09vYzJGdDltejZrVUI0RlMzTFNRTmNVTTF6Mm5PR0REVlhsRXU1U3oydnpDZk1LekRjRWtkWlhDU3d0MUljUXZRU0t5S3MtTUE?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-2044c3f1e337f8874db7823c",
-    "title": "東海オンエアりょうが手掛ける「R COFFEE STAND」が東北初出店！「中テレ祭り2026」に12月5日（土）より2日間限定で登場",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-13",
-    "location": null,
-    "organizer": null,
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00LVRVTGdLYkxfWkIxVndmM3lOVzBkRnBfNU10dWZYaWp4LWNUVm5MMG9KVjQtWG1ienlzWUgySW9SS05abVRodEU0M3h1dVA4T3k2WTQ3Q3VGWlVnZmxfVkhQOURCUWZZcXJB?oc=5",
     "status": "candidate"
   },
   {
@@ -1867,7 +1732,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-28",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
