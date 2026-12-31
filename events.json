@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-81e86a83f575ad16f5ff5cc3",
-    "title": "12月26日～31日限定！コーヒー豆のお得な年末フェア、全国の直営ショップにて開催のお知らせ！",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": "2026-12-26",
-    "end_date": "2026-12-31",
-    "date_quality": "inferred_year",
-    "published_at": "2026-12-18",
-    "location": null,
-    "organizer": null,
-    "source": "キーコーヒー株式会社",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVMDVJXzlsZ09lelljY1B1ZXlUWFBTa0xtMkU0cVNGNHZjTC1RcTBEZEx3UVRoYTZpajQ4UHFqNU4tSnFiQ1NLTVdPeUowTmZWR3U3QjZR?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-cb9c6200f3cd3c0f24b0834f",
     "title": "【岡山市南区】うのまち珈琲店 岡山南店で保護犬・保護猫の里親募集写真展が開催されるみたい。2026年12月30日〜2027年1月31日",
     "region": "岡山",
@@ -87,6 +72,21 @@
     "organizer": null,
     "source": "Web-Komachi",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53X2diWXFyNWZheldJR0RLMlBrRV9pMlE2N09Sc1liTU5EeDRsUFdLWGEwVEQ2OXdMb1VQakhyTnhYaGFjelQ2S2JJMHQ5QQ?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-05d4cdc41e91b83d310d4154",
+    "title": "12/26（土）〜1/3（日）ららぽーとTOKYO-BAYにて「2027年福袋特集」が開催！ミスタードーナツやルピシアは年内から、ゴディバやコメダ珈琲店は元日から販売",
+    "region": "地域未確認",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-29",
+    "location": null,
+    "organizer": null,
+    "source": "船橋つうしん",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93ckM2UzNSZkQwX3FiRnd6MzY4TUtuc1FIVi1VekZtanR3S1JBTG1HV284TWFkVS10cDUxUVRHMDgteTNNbElIcDhJMlJmOUZtbHc?oc=5",
     "status": "candidate"
   },
   {
@@ -237,6 +237,21 @@
     "organizer": null,
     "source": "au Webポータル",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTmVkTXpTMmdQdldkYlVBZ0xZX1lBM0Uwd092Z0laeFlyNGk3OERqMmYtd1hfbFF1LUExWDlOWVYtNTNpdXBfQ2w2SnBGRXBsVTJHZlZjanUyWXFUWkZTWlYtYllKX1BKbXprNUJn?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-521b8000e665689eb639729b",
+    "title": "“日本初のコーヒー栽培地” 沖縄県産を試飲「酸味なく甘くておいしかった」 恩納村・琉球村で焙煎体験も（沖縄タイムス）",
+    "region": "沖縄",
+    "type": "試飲会",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-24",
+    "location": null,
+    "organizer": null,
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UOTJ1SnROWS1FRHhPXzV0UDV0cmxCYmZxYUU5dVhUbXpZcDVock10OUxOWTAzbjF3bTh3NWZFY0hOanRrZWVyeVJqY0N4elVwZHRLSmpsVTRXX1gwNGRHMjlscDJpd1ZiQ3NCdWxMdVN0MHdreEVsNHFkTklWRFE?oc=5",
     "status": "candidate"
   },
   {
@@ -1597,11 +1612,11 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-27",
+    "published_at": "2026-12-31",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Yd05kM21zeUlNdTVSbG5JbmthZkFyb0NqQ1lwV2lMQWRqb25HQ3VJdUVjMHdRZkhCcFZhcUxFLWc2RFczMG8xMGlWWTdVMVBzZ0U2eA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Yd05kM21zeUlNdTVSbG5JbmthZkFyb0NqQ1lwV2lMQWRqb25HQ3VJdUVjMHdRZkhCcFZhcUxFLWc2RFczMG8xMGlWWTdVMVBzZ0U2eNIBWkFVX3lxTFBDWEpXVWt3eG9HM0dxLU9xajhGWGZhSk5tMUFjdzk3TTFnckpMbExGVm1aYjVlYzdZRGpFZzlsQ1RReWlmSFpXMl9GY0tWaXdOV2dNQWJRYkcxQQ?oc=5",
     "status": "candidate"
   },
   {
@@ -2051,7 +2066,7 @@
     "location": null,
     "organizer": null,
     "source": "日経クロストレンド",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdTA5ZkpHOW1TMWZVT0tmbVAxQzB3d251TkV2Q0ZpaFJtQVhJV1dvcFpPQWhYYVRFSkVDMWZCQkVqWDBpNE8yOGRJNXZoeUpNd2pEREFSbk1NeVAxYjV5X01haVFrSDVKYk5GcW9MVU0wY2RXcHZMMGxoNWd6UjAxczVSWDQzNGthWVZmd3BQbTZXV3JUWGxJVnJDcGtueERCX1lsUW1KcUJUTmRMZXc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tVDF1TGFHQXNWWkhLSktsTHdKNzZlYjVaMExpN1BhWXczX2l3YWdYTVRRajRvVERuRTQwVGN1NGY5U2k5ZkFKeGxIUXFjRFN2cFduNlY5RHF1OWVEN01YRnR0R3BGR243Yk5iOTF5Yw?oc=5",
     "status": "candidate"
   },
   {
