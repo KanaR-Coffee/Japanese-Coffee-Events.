@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "status": "partial",
-  "attempted_at": "2026-12-30T09:02:05+09:00",
-  "last_success_at": "2026-12-30T09:02:05+09:00",
-  "last_full_success_at": "2026-12-29T11:07:50+09:00",
+  "status": "success",
+  "attempted_at": "2026-12-31T09:17:55+09:00",
+  "last_success_at": "2026-12-31T09:17:55+09:00",
+  "last_full_success_at": "2026-12-31T09:17:55+09:00",
   "queries_attempted": 48,
-  "queries_succeeded": 47,
+  "queries_succeeded": 48,
   "successful_queries": [
     "全国",
     "北海道",
@@ -15,6 +15,7 @@
     "秋田",
     "山形",
     "福島",
+    "茨城",
     "栃木",
     "群馬",
     "埼玉",
@@ -55,10 +56,8 @@
     "鹿児島",
     "沖縄"
   ],
-  "failed_queries": {
-    "茨城": "HTTPError"
-  },
-  "event_count": 146,
+  "failed_queries": {},
+  "event_count": 147,
   "verified_count": 0,
-  "candidate_count": 146
+  "candidate_count": 147
 }

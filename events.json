@@ -795,6 +795,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-9ab31e9554c8a183b58154ef",
+    "title": "これから、コーヒーECの販売戦略をテーマにした無料セミナーを11月10日に開催へ",
+    "region": "地域未確認",
+    "type": "セミナー・体験",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-29",
+    "location": null,
+    "organizer": null,
+    "source": "Dellows News",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2ZE1OT2JPaGpFeGxWOWFhbmJXRnlMcnBVT2UybHhLWF9KWE5jRTc4bFdDQ1lucnM2OFo0Q0tMdDdQOWFvc3Vv?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-f0104c1eb4246d28c809111a",
     "title": "たくマルシェ 多久珈琲祭",
     "region": "地域未確認",
@@ -915,21 +930,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-00c0664681c9b064d6d3a942",
-    "title": "コーヒー、干し芋 相性探る ひたちなかでフェス 特産品の魅力向上へ（茨城新聞クロスアイ）",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-15",
-    "location": null,
-    "organizer": null,
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nQzJFeTFLS3VvY0YtUENBVUozMjdKMHJ4SUxpSVdtUC1CV1hDb0RlUllSR2kzTUMwTncxaW5pNzJUMG41SGRaaGdoMTNFbXlnSVUzUjJXNEtSOGJiY201SUtnZ09qcm0tSTFwcXJYMEFvLVk5N1VTdk1VWEUyOGs?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-361d8da3a9c965ef1db03a78",
     "title": "コーヒーがらや着物の端切れをアートに ホテルと大阪芸大が廃材活用イベント １４日から",
     "region": "地域未確認",
@@ -952,7 +952,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-29",
+    "published_at": "2026-12-30",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
@@ -1147,7 +1147,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-24",
+    "published_at": "2026-12-27",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
@@ -1242,6 +1242,21 @@
     "organizer": null,
     "source": "フードウイークリーWEB",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VVldmN3BPaDVPOFNWMzBCa0dZWm9TNFQyTE8tb1d3NEFRWUZYdV91XzlrOGRCNHhOcWdaQVRBbUMtUEF1dDZZXzhyLUpwaWVo?oc=5",
+    "status": "candidate"
+  },
+  {
+    "id": "news-926c0e16d8a3dd5e41fabe74",
+    "title": "保護犬・保護猫に新しい家族を 岡山市のカフェで写真展「ADOPT ME！」開催 岡山",
+    "region": "岡山",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-30",
+    "location": null,
+    "organizer": null,
+    "source": "KSBニュース",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FUEZ4UFEwR3otQWprQWxJY2VuX0pRX2YyVlZNbXIzaDRWRnNlR29OVEJlRUtmSzNJeXZxZjQ1Ty1ORGE1Q3Flb0pZZjZTRTFx?oc=5",
     "status": "candidate"
   },
   {
@@ -1495,8 +1510,8 @@
     "published_at": "2026-11-25",
     "location": null,
     "organizer": null,
-    "source": "時事ドットコム",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DckdiYXBvRzJCd3RKYUkzY3JXZVVPUnFOcGkzcjNXUTQtcjlWM2pMWUt0MEdLeW42aWRVcy1kWFBhbUFiQzVoYnA0M2NGUkQxcTM1UktEbUhPdEpCV3BsSWNVN1JvVGxITFl3?oc=5",
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DSndHNUEwbnh1aWo5LWJ4RXRsOWxta1JyT09CZEpQS29qQnNlc2NqdnM2a0JHWDhfd2QxLWdLREtDQXlvdFNtOHp6V2x5TnpJeHctekRJOHlOOThnOExPSkd5ZlhDWnZvcWU0?oc=5",
     "status": "candidate"
   },
   {
