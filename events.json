@@ -120,6 +120,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-62670ff3a75d0de4ee5ab4e4",
+    "title": "12/5（土）ワクドキ！MARCHEが加古川駅南広場で開催！コーヒー・焼き菓子・ねこ雑貨など10店が出店",
+    "region": "地域未確認",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-02",
+    "location": null,
+    "organizer": null,
+    "source": "かこがわノート",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IUUFBVXpYdkl5aE5JVGluN2cxdUhrQlVfTmYzdmlMT1JqQzE3VDFiajFkSGZycmVERjlzdk5yMlN1YnZ3WlNqVnlDMGNDdmNXLWVYR3JyVThpYmMzZGxhdThJUnYyOWFK?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-c48b15f7c12159617ad76125",
     "title": "12/6(日)『スクスククリスマスマーケット』人気のお菓子店やカフェも出店！米粉肉まん･アップルパイ･クッキー缶･ロースイーツ･チーズケーキなど美味しいものや素敵なモノが集います♪サンタさんからのお手紙WSも！@長野県長野市",
     "region": "長野",
@@ -600,36 +615,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-3519298b3f67eac92c8cf497",
-    "title": "【ブランド誕生20周年】大沢たかおさんの特別ナレーションとともに珈琲を愉しむ体験型イベント『AGF(R) 珈琲を、こころに。ちょっと贅沢な珈琲店の世界Navigated by TAKAO OSAWA』開催",
-    "region": "地域未確認",
-    "type": "その他",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-17",
-    "location": null,
-    "organizer": null,
-    "source": "AGARA 紀伊民報",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LallWdVprVFZ5Y1M5NXhFREJZUEV3RndJb1MxR01LeW1DNGJ4WFl1eWlBRDdVYVdkYzZpLUlIQ2k5Mmo4ZUItSUZXWTFzU2s?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-3a997c4bd4caeb5d7d8ead75",
-    "title": "【ブランド誕生20周年】大沢たかおさんの特別ナレーションとともに珈琲を愉しむ体験型イベント『AGF® 珈琲を、こころに。ちょっと贅沢な珈琲店の世界Navigated by TAKAO OSAWA』開催 | 味の素AGF株式会社のプレスリリース",
-    "region": "地域未確認",
-    "type": "その他",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-17",
-    "location": null,
-    "organizer": null,
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92a0tzbGZJR0JlU2VJTmRrMVhBMEwxZzhsSGJHVEpJOXlZekV6MU9Ia0NqQlZxMDQ2Q184OW1lS2J2cFVsR0Zxd1ZRVHBJRElSQ0pEdFhhQ1g2bV9ESk13MXNNZjM2bjkzb1Vr?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-bd675ed76f7d475aff56ba2e",
     "title": "【ラルフ ローレン】ホリデーイベント開催！東京ミッドタウンにアイスリンクやコーヒー トラックが登場",
     "region": "東京",
@@ -657,21 +642,6 @@
     "organizer": null,
     "source": "東京バーゲンマニア",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43YmpfUTlrUDVVQW9BVnpuNEdXamtGWFpMY09NMHU1NjRwX3dabEdzLTVvcWtQNEFuMW5jWkJuTzhvMzJLTGNzWjdTRGFuMlNrN0dR?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-5e6c2facaa8e9e73b5bf674d",
-    "title": "【富士すばるランド】11/20「山梨県民の日」特別企画 入園料無料＆ワンデーパスポートを特別割引！『パンとコーヒーとスイーツのマルシェ2026』開催",
-    "region": "山梨",
-    "type": "マーケット",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-17",
-    "location": null,
-    "organizer": null,
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NnlPOGhqd2ExZDhKVTZ6dWtjaUUxUkwwR0kxaUJtZXZGUjNVR2s1Mlp3ZUROUkNidGdVcmxhbEsxeUMzaG1BaUFIUUxscE9DVkZ1alFqamtfOUZqWmVYQTdOT1BrNHhsbVlz?oc=5",
     "status": "candidate"
   },
   {
@@ -911,7 +881,7 @@
     "location": null,
     "organizer": null,
     "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkRkZOSzB3b0cyakhXWVhRbjZfaXl1RVVLMm5pRTd0RHZ1S3ZoODBIU2ZMU2gycTY4eHNHRmdhTXEwTVJKMVBGZHE2SjdsVUJyeVBBcXU4VjRVeWExUjZPaDlpUFZwaEE3UXJLM1pJYl9keG9rQjJWbkFLWGFEWHM?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTVHbkVhem5tZkNRb2hGd2l3TlozSGRNYlRTcWxIbFVEUFN6TjVxNlo1eWpKcjF2V3dKaE9zWVNwUGRXR1dCdVNrQ01WVERiTEg0dTJJWkVGY3FFVE9yREpGVGVadzA0QWM1WmdtMEZ4TmRvOGkxZ1hTellhUG9qbGszcnFlc2RMR3Z2am13?oc=5",
     "status": "candidate"
   },
   {
@@ -967,7 +937,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-30",
+    "published_at": "2027-01-01",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
@@ -1110,6 +1080,21 @@
     "status": "candidate"
   },
   {
+    "id": "news-f908773e02c094194b7b96ac",
+    "title": "コーヒー好きにはたまらない！マイスターから直接学ぶ「おいしい一杯」の淹れ方《読者イベントレポ》",
+    "region": "地域未確認",
+    "type": "その他",
+    "start_date": null,
+    "end_date": null,
+    "date_quality": "unknown",
+    "published_at": "2026-12-27",
+    "location": null,
+    "organizer": null,
+    "source": "東京バーゲンマニア",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pcEN3QklsTHBKc05CMHIxZGJaS2VkV0R4VV9hZ0gteG14dmxDbHhmOU03ZUJ6LVlEVExGbWpEelBBVU5jTFNmb1VJaFRUaVRBOEUw?oc=5",
+    "status": "candidate"
+  },
+  {
     "id": "news-105af4e1f096076455f24629",
     "title": "コーヒー豆がお得なマルシェ キャラバンコーヒー松本営業所",
     "region": "地域未確認",
@@ -1201,7 +1186,7 @@
   },
   {
     "id": "news-d12c3fdf1c9d5f05f252213d",
-    "title": "ベイステージ横浜432 珈琲店主がドリップ講座 自治会主催イベントで〈横浜市神奈川区〉",
+    "title": "ベイステージ横浜432 珈琲店主がドリップ講座 自治会主催イベントで 横浜市神奈川区",
     "region": "神奈川",
     "type": "セミナー・体験",
     "start_date": null,
@@ -1210,8 +1195,8 @@
     "published_at": "2026-12-26",
     "location": null,
     "organizer": null,
-    "source": "ｄメニューニュース",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLWFRCQW1ka284T2JJcGFTMW52bGFieFYxaFdURVpsMGVrY0lFZkZSVFYxNmZpVWxpZ1VjM1h3Z0xRaWRRMGpjOEhpcHh3VHJGZUF6MTJPRG9JcEpJMkxCMC1QZ2NpRGNUMHZ4VXplSDZIQWFvT3VvT2tHWdIBgAFBVV95cUxOUzlLd0xwbXRGTVB0aDkyNzFmeVpfd2l3dk9vbXJhX2JKWTQ2RGZpVDloZ2pzVmdnemticXk3OWFmMEg5TjNnNHRGVjEwQS1tSmNBVEUwSl9UNU9lR2d1cWs4OTRXa3NHMTlURmFMRXFfRVQzMEJra1llSTNXQ21WZw?oc=5",
+    "source": "au Webポータル",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5UHNwczd1ZVBEQWdaZWxKRUlVQnRsVUdpcmZDZGRYMjM3SDZHOHRXQlF2cFBlZ3FvcFl3UTBtLUI4YmpHMWRZQzE0WXpCcThJMF9nNEF6czBMREZkZzhMMDNlNzBKSFNkUnJiTXZ3?oc=5",
     "status": "candidate"
   },
   {
@@ -1290,21 +1275,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-fcd5353d9db765e57a1d2256",
-    "title": "全国25都道府県・41店のコーヒーが名古屋に集結。「NAGOYA COFFEE FESTIVAL」を11月21日・22日、ノリタケの森で開催",
-    "region": "愛知",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-17",
-    "location": null,
-    "organizer": null,
-    "source": "valuepress",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMFROUFNzb1U1WW1lek8xM0duZFJ4TXZZdXBKTy04ZjBuVTRFWTY1Q3IybVhpN1hsRzIyU29nUjRoWHVKckhtSUs0TG1OZkRSQk9RUzZvMGdLRHM?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-ac5ce1f825650898bf687800",
     "title": "全国からマニア集結！？飲み比べ最高【滋賀・珈琲イベント】「ここだけグルメ」リピ確定！潜入レポート",
     "region": "地域未確認",
@@ -1365,36 +1335,6 @@
     "status": "candidate"
   },
   {
-    "id": "news-83917632e418d92b2844f06d",
-    "title": "千葉・ボタニカミュージアムでコーヒーフェス 花とのコラボ企画も",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-17",
-    "location": null,
-    "organizer": null,
-    "source": "千葉経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5keUdDTzFHTHY0LWQ3V3dzRWJnbXFBZVFLU0xPSEJhdDZYU0E4Nm5jb2VDWTY3OGFUYnBDcU5HMTRzLVlCMkJsTmEwbmFPa25T?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-7028869c92e26c4490f55083",
-    "title": "千葉・ボタニカミュージアムでコーヒーフェス 花とのコラボ企画も (みんなの経済新聞ネットワーク)",
-    "region": "地域未確認",
-    "type": "フェスティバル",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-17",
-    "location": null,
-    "organizer": null,
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaHQtclZnOUJrck1EWVlqMUJRSlhLd0h4RHV0eWo2WFFqSW9qalQtUU1tV3pBWXNpUXQyclp5WmZSQklHdTVyR0U4eGcyLWlMN0RRSlo0aWpoT3habkRObUtDRHpkSzlhS2Y0by1rbmVrUWo3dnlMSTJ2d2h4VkI2SkZFczhWQlFEbENuZW9B?oc=5",
-    "status": "candidate"
-  },
-  {
     "id": "news-860449167c179fe73ad53e28",
     "title": "千葉・登渡神社の境内で本とコーヒーのイベント 文化財親しむ入り口に",
     "region": "地域未確認",
@@ -1422,21 +1362,6 @@
     "organizer": null,
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWVVR01yXzNWMmtDelZhQlVOVEpSaGZtS3ladkY4WmlKRjBwQ3J5S2F3THctSlRBOVppb2Y5dC1wd28ybkZOSnp6Nk5Xeno1UktDRU9hSWZNb0REUkRXNXk3RjhacUVVN2YwTkRWdWY4aGprVTdtRW8yZ09JRkhJMUNiamtBTHRsVTBmZzVn?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-a536b5d79030e05b3d2c03dd",
-    "title": "名古屋 ノリタケの森 25周年記念イベント「NORITAKE COFFEE GARDEN」｜レッツエンジョイ東京",
-    "region": "地域未確認",
-    "type": "その他",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-17",
-    "location": null,
-    "organizer": null,
-    "source": "レッツエンジョイ東京",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vaW1CN0tuQVdqZzNSc3phT0JSbFU4MENmc0N1cWFPTGQ1VkxGaTZ1NmxDQ0pWSk51LTFOQUxOVnBUNThsaENCSDF1Rng0bmMxbUE?oc=5",
     "status": "candidate"
   },
   {
@@ -1822,7 +1747,7 @@
     "start_date": null,
     "end_date": null,
     "date_quality": "unknown",
-    "published_at": "2026-12-28",
+    "published_at": "2027-01-01",
     "location": null,
     "organizer": null,
     "source": "ウォーカープラス",
@@ -2052,21 +1977,6 @@
     "organizer": null,
     "source": "神戸経済新聞",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xTHhDTXpLQ2E3RS1fejJ2QmFrT1RVbkZLeXM4NXc4bWdFNW5ZaUNpUjIwb2ttLUlLY0dYWmtkV0wyQXNsTndRV09WaFdPZExiengw?oc=5",
-    "status": "candidate"
-  },
-  {
-    "id": "news-20f2359492f8d62024658eae",
-    "title": "過去最多10万人が来場、コーヒー展示会で見えた新潮流",
-    "region": "地域未確認",
-    "type": "競技会・展示会",
-    "start_date": null,
-    "end_date": null,
-    "date_quality": "unknown",
-    "published_at": "2026-11-17",
-    "location": null,
-    "organizer": null,
-    "source": "日経クロストレンド",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tVDF1TGFHQXNWWkhLSktsTHdKNzZlYjVaMExpN1BhWXczX2l3YWdYTVRRajRvVERuRTQwVGN1NGY5U2k5ZkFKeGxIUXFjRFN2cFduNlY5RHF1OWVEN01YRnR0R3BGR243Yk5iOTF5Yw?oc=5",
     "status": "candidate"
   },
   {
